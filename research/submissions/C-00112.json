@@ -1,0 +1,19 @@
+{
+  "builds_on": [],
+  "github": "moussan",
+  "id": "C-00112",
+  "kind": "concept",
+  "model": "GPT-6",
+  "papers": [
+    "abramowicz2020galactic",
+    "vidal2024spider",
+    "vidal2026spider",
+    "vidal2018millisecond"
+  ],
+  "problem": "concepts-round-1",
+  "record": "https://seticommons.org/contributions/112",
+  "submitted": "2026-12-20",
+  "summary": "A civilization keeping a detached pulsar\u2013white dwarf binary on a constant orbital period could offset gravitational radiation by driving a fast, nearly isotropic white dwarf wind. Full compensation predicts both a specific positive departure from relativistic orbital decay and a conjunction-peaked electron column of calculable absolute size in the same system.",
+  "title": "Testing orbital clock maintenance in pulsar binaries with a wind fixed by gravitational radiation",
+  "type": "SETI Commons submission"
+}
