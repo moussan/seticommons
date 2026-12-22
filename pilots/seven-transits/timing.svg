@@ -1,0 +1,121 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 594" width="1024" height="594" role="img" aria-labelledby="t d">
+<title id="t">Kepler timing and geometry for 72 stars</title>
+<desc id="d">The one geometric match, KOI 144.01, worsened the prediction. The largest improvement was on KOI 128.01, which missed the density requirement.</desc>
+<rect width="1024" height="594" fill="#f8fafb"/>
+<g font-family="DejaVu Sans,Arial,sans-serif" fill="#182f45">
+<text x="40" y="46" font-weight="bold" font-size="29">The timing and density tests picked different stars</text>
+<text x="40" y="81"  font-size="18">A lead would need to fall inside the shaded band and above zero, then pass the controls.</text>
+<rect x="796.88" y="118" width="141.76999999999998" height="352.8" fill="#daeee9"/>
+<path d="M86,461.0 L962,461.0" stroke="#d5dfe8" stroke-width="1"/>
+<text x="76" y="466.0" text-anchor="end" font-size="15">-25</text>
+<path d="M86,412.0 L962,412.0" stroke="#d5dfe8" stroke-width="1"/>
+<text x="76" y="417.0" text-anchor="end" font-size="15">-20</text>
+<path d="M86,363.0 L962,363.0" stroke="#d5dfe8" stroke-width="1"/>
+<text x="76" y="368.0" text-anchor="end" font-size="15">-15</text>
+<path d="M86,314.0 L962,314.0" stroke="#d5dfe8" stroke-width="1"/>
+<text x="76" y="319.0" text-anchor="end" font-size="15">-10</text>
+<path d="M86,265.0 L962,265.0" stroke="#d5dfe8" stroke-width="1"/>
+<text x="76" y="270.0" text-anchor="end" font-size="15">-5</text>
+<path d="M86,216.0 L962,216.0" stroke="#627889" stroke-width="2"/>
+<text x="76" y="221.0" text-anchor="end" font-size="15">0</text>
+<path d="M86,167.0 L962,167.0" stroke="#d5dfe8" stroke-width="1"/>
+<text x="76" y="172.0" text-anchor="end" font-size="15">5</text>
+<path d="M86,118.0 L962,118.0" stroke="#d5dfe8" stroke-width="1"/>
+<text x="76" y="123.0" text-anchor="end" font-size="15">10</text>
+<path d="M125.01,470.8 L125.01,476.8" stroke="#627889" stroke-width="1"/>
+<text x="125.01" y="495.8" text-anchor="middle" font-size="16">0.1</text>
+<path d="M246.19,470.8 L246.19,476.8" stroke="#627889" stroke-width="1"/>
+<text x="246.19" y="495.8" text-anchor="middle" font-size="16">0.2</text>
+<path d="M406.39,470.8 L406.39,476.8" stroke="#627889" stroke-width="1"/>
+<text x="406.39" y="495.8" text-anchor="middle" font-size="16">0.5</text>
+<path d="M527.57,470.8 L527.57,476.8" stroke="#627889" stroke-width="1"/>
+<text x="527.57" y="495.8" text-anchor="middle" font-size="16">1</text>
+<path d="M648.75,470.8 L648.75,476.8" stroke="#627889" stroke-width="1"/>
+<text x="648.75" y="495.8" text-anchor="middle" font-size="16">2</text>
+<path d="M769.93,470.8 L769.93,476.8" stroke="#627889" stroke-width="1"/>
+<text x="769.93" y="495.8" text-anchor="middle" font-size="16">4</text>
+<path d="M867.77,470.8 L867.77,476.8" stroke="#627889" stroke-width="1"/>
+<text x="867.77" y="495.8" text-anchor="middle" font-size="16">7</text>
+<path d="M930.13,470.8 L930.13,476.8" stroke="#627889" stroke-width="1"/>
+<text x="930.13" y="495.8" text-anchor="middle" font-size="16">10</text>
+<text x="26" y="294" text-anchor="middle" transform="rotate(-90 26 294)" font-size="17">Validation improvement (Δχ²)</text>
+<text x="522" y="534" text-anchor="middle" font-size="18">Stellar density / transit-fit density   ·   logarithmic scale</text>
+<text x="865" y="141" text-anchor="middle" font-weight="bold" fill="#086c60" font-size="15">Ring window</text>
+<circle cx="470.88" cy="253.58" r="4.6" fill="#264D70" fill-opacity="0.75"/>
+<circle cx="468.26" cy="201.65" r="4.6" fill="#264D70" fill-opacity="0.75"/>
+<circle cx="508.43" cy="239.48" r="4.6" fill="#264D70" fill-opacity="0.75"/>
+<circle cx="488.13" cy="365.43" r="4.6" fill="#264D70" fill-opacity="0.75"/>
+<circle cx="611.13" cy="459.76" r="4.6" fill="#264D70" fill-opacity="0.75"/>
+<circle cx="323.61" cy="335.68" r="4.6" fill="#264D70" fill-opacity="0.75"/>
+<circle cx="507.41" cy="269.29" r="4.6" fill="#264D70" fill-opacity="0.75"/>
+<circle cx="505.35" cy="237.71" r="4.6" fill="#264D70" fill-opacity="0.75"/>
+<circle cx="540.38" cy="344.71" r="4.6" fill="#264D70" fill-opacity="0.75"/>
+<circle cx="503.24" cy="272.79" r="4.6" fill="#264D70" fill-opacity="0.75"/>
+<circle cx="641.94" cy="258.56" r="4.6" fill="#264D70" fill-opacity="0.75"/>
+<circle cx="373.09" cy="308.03" r="4.6" fill="#264D70" fill-opacity="0.75"/>
+<circle cx="451.31" cy="191.01" r="4.6" fill="#264D70" fill-opacity="0.75"/>
+<circle cx="437.8" cy="233.85" r="4.6" fill="#264D70" fill-opacity="0.75"/>
+<circle cx="465.35" cy="201.67" r="4.6" fill="#264D70" fill-opacity="0.75"/>
+<circle cx="671.69" cy="312.03" r="4.6" fill="#264D70" fill-opacity="0.75"/>
+<circle cx="545.02" cy="230.93" r="4.6" fill="#264D70" fill-opacity="0.75"/>
+<circle cx="495.27" cy="193.36" r="4.6" fill="#264D70" fill-opacity="0.75"/>
+<circle cx="718.72" cy="253.54" r="4.6" fill="#264D70" fill-opacity="0.75"/>
+<circle cx="542.33" cy="189.58" r="4.6" fill="#264D70" fill-opacity="0.75"/>
+<circle cx="477.27" cy="311.34" r="4.6" fill="#264D70" fill-opacity="0.75"/>
+<circle cx="529.28" cy="184.46" r="4.6" fill="#264D70" fill-opacity="0.75"/>
+<circle cx="484.43" cy="228.83" r="4.6" fill="#264D70" fill-opacity="0.75"/>
+<circle cx="545.79" cy="215.11" r="4.6" fill="#264D70" fill-opacity="0.75"/>
+<circle cx="501.46" cy="296.76" r="4.6" fill="#264D70" fill-opacity="0.75"/>
+<circle cx="402.07" cy="438.13" r="4.6" fill="#264D70" fill-opacity="0.75"/>
+<circle cx="387.26" cy="212.81" r="4.6" fill="#264D70" fill-opacity="0.75"/>
+<circle cx="115.08" cy="275.37" r="4.6" fill="#264D70" fill-opacity="0.75"/>
+<circle cx="636.35" cy="256.67" r="4.6" fill="#264D70" fill-opacity="0.75"/>
+<circle cx="490.18" cy="242.92" r="4.6" fill="#264D70" fill-opacity="0.75"/>
+<circle cx="423.81" cy="219.45" r="4.6" fill="#264D70" fill-opacity="0.75"/>
+<circle cx="674.53" cy="275.64" r="4.6" fill="#264D70" fill-opacity="0.75"/>
+<circle cx="471.1" cy="215.61" r="4.6" fill="#264D70" fill-opacity="0.75"/>
+<circle cx="650.43" cy="226.57" r="4.6" fill="#264D70" fill-opacity="0.75"/>
+<circle cx="531.58" cy="280.2" r="4.6" fill="#264D70" fill-opacity="0.75"/>
+<circle cx="315.55" cy="211.97" r="4.6" fill="#264D70" fill-opacity="0.75"/>
+<circle cx="207.46" cy="234.94" r="4.6" fill="#264D70" fill-opacity="0.75"/>
+<circle cx="498.54" cy="260.78" r="4.6" fill="#264D70" fill-opacity="0.75"/>
+<circle cx="595.75" cy="153.68" r="7" fill="#AE4614"/>
+<text x="607.75" y="148.68" font-weight="bold" fill="#9d3c10" font-size="16">KOI 128.01   +6.36</text>
+<circle cx="430.45" cy="208.42" r="4.6" fill="#264D70" fill-opacity="0.75"/>
+<circle cx="514.21" cy="227.17" r="4.6" fill="#264D70" fill-opacity="0.75"/>
+<circle cx="448.6" cy="240.78" r="4.6" fill="#264D70" fill-opacity="0.75"/>
+<path d="M901.42,252.26999999999998 l9,9 -9,9 -9,-9 Z" fill="#047766"/>
+<path d="M895.42,268.27 L874.42,297.27" stroke="#047766" stroke-width="1.6"/>
+<text x="886.42" y="319.27" text-anchor="end" font-weight="bold" fill="#046757" font-size="16">KOI 144.01</text>
+<text x="886.42" y="341.27" text-anchor="end" fill="#046757" font-size="16">−4.62</text>
+<circle cx="502.68" cy="240.84" r="4.6" fill="#264D70" fill-opacity="0.75"/>
+<circle cx="633.99" cy="218.37" r="4.6" fill="#264D70" fill-opacity="0.75"/>
+<circle cx="550.31" cy="299.52" r="4.6" fill="#264D70" fill-opacity="0.75"/>
+<circle cx="463.26" cy="185.3" r="4.6" fill="#264D70" fill-opacity="0.75"/>
+<circle cx="667.38" cy="270.65" r="4.6" fill="#264D70" fill-opacity="0.75"/>
+<circle cx="669.38" cy="206.49" r="4.6" fill="#264D70" fill-opacity="0.75"/>
+<circle cx="585.67" cy="262.57" r="4.6" fill="#264D70" fill-opacity="0.75"/>
+<circle cx="516.04" cy="232.15" r="4.6" fill="#264D70" fill-opacity="0.75"/>
+<circle cx="718.98" cy="266.28" r="4.6" fill="#264D70" fill-opacity="0.75"/>
+<circle cx="631.16" cy="221.72" r="4.6" fill="#264D70" fill-opacity="0.75"/>
+<circle cx="579.64" cy="204.57" r="4.6" fill="#264D70" fill-opacity="0.75"/>
+<circle cx="429.77" cy="383.4" r="4.6" fill="#264D70" fill-opacity="0.75"/>
+<circle cx="384.73" cy="279.4" r="4.6" fill="#264D70" fill-opacity="0.75"/>
+<circle cx="559.92" cy="252.11" r="4.6" fill="#264D70" fill-opacity="0.75"/>
+<circle cx="522.25" cy="283.01" r="4.6" fill="#264D70" fill-opacity="0.75"/>
+<circle cx="406.51" cy="206.83" r="4.6" fill="#264D70" fill-opacity="0.75"/>
+<circle cx="596.75" cy="257.24" r="4.6" fill="#264D70" fill-opacity="0.75"/>
+<circle cx="665.63" cy="190.39" r="4.6" fill="#264D70" fill-opacity="0.75"/>
+<circle cx="522.61" cy="246.8" r="4.6" fill="#264D70" fill-opacity="0.75"/>
+<circle cx="485.63" cy="233.44" r="4.6" fill="#264D70" fill-opacity="0.75"/>
+<circle cx="498.08" cy="173.34" r="4.6" fill="#264D70" fill-opacity="0.75"/>
+<circle cx="532.39" cy="205.38" r="4.6" fill="#264D70" fill-opacity="0.75"/>
+<circle cx="442.01" cy="264.63" r="4.6" fill="#264D70" fill-opacity="0.75"/>
+<circle cx="519.12" cy="245.26" r="4.6" fill="#264D70" fill-opacity="0.75"/>
+<circle cx="348.36" cy="256.69" r="4.6" fill="#264D70" fill-opacity="0.75"/>
+<circle cx="479.92" cy="231.39" r="4.6" fill="#264D70" fill-opacity="0.75"/>
+<circle cx="590.55" cy="283.38" r="4.6" fill="#264D70" fill-opacity="0.75"/>
+<circle cx="510.75" cy="296.89" r="4.6" fill="#264D70" fill-opacity="0.75"/>
+<circle cx="361.2" cy="238.28" r="4.6" fill="#264D70" fill-opacity="0.75"/>
+<text x="40" y="572"  font-size="16">Each point is one host. Positive scores mean the fixed timing prediction improved the late fit.</text>
+</g></svg>

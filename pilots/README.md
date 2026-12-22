@@ -7,6 +7,7 @@ What would a proposed technology have to leave behind, and could ordinary astrop
 | Study | Measured result | Evidence |
 | --- | --- | --- |
 | [Metals without their minerals?](white-dwarfs/) | In 25 of 37 white dwarfs, even expanded abundance limits rule out a specific alloy as the source of half the iron under fresh mixing. No object passed the full screen. | [Methods](white-dwarfs/Research-Note.md) · [37 stars](white-dwarfs/bounds.csv) · [Controls](white-dwarfs/simulations.csv) |
+| [Could seven orbiting screens look like one planet?](seven-transits/) | The only star with both the predicted density discrepancy and enough timings failed its late timing test. Across 72 hosts, no lead passed. | [72 hosts](seven-transits/observed.csv) · [Recovery](seven-transits/injections.csv) · [Queries](seven-transits/inputs.json) |
 
 ## How to read these results
 

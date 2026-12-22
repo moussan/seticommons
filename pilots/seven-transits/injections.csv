@@ -1,0 +1,7 @@
+group,minutes,trials,passes,exact
+all,1,1008,367,366
+density_match,1,14,0,0
+all,5,1008,776,774
+density_match,5,14,14,14
+all,10,1008,880,878
+density_match,10,14,14,14

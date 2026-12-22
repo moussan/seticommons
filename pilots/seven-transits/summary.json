@@ -1,0 +1,21 @@
+{
+  "geometry_rows": 234,
+  "timing_rows": 25667,
+  "timing_kois": 139,
+  "good_timing_rows": 22095,
+  "bad_timing_rows": 3572,
+  "candidate_or_confirmed": 164,
+  "valid_geometry": 144,
+  "density_matches": 3,
+  "eligible": 84,
+  "too few cycles": 41,
+  "no timing table": 18,
+  "period mismatch": 1,
+  "tested_hosts": 72,
+  "tested_matches": 1,
+  "cycles_used": 2487,
+  "events_used": 15359,
+  "timing_pass": 0,
+  "leads": 0,
+  "duplicate_rows": 0
+}
