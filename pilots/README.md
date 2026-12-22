@@ -17,6 +17,7 @@ What would a proposed technology have to leave behind, and could ordinary astrop
 | [Could a laser hide one sodium line during transit?](sodium-doublet/) | No significant reversal in ten planets. Only WASP-189 b disfavors 75% filling in both reductions, and only for emission matching the absorption profile. | [Limits](sodium-doublet/stable.csv) · [Width tests](sodium-doublet/profiles.csv) · [False alarms](sodium-doublet/families.csv) |
 | [Can redirected sunlight account for the motion of dark comets?](photon-recoil/) | At the reference masses, two of seven bodies need more than one disk of sunlight even with ideal redirection. A flat mirror fails for a third. | [Limits](photon-recoil/limits.csv) · [Radial tests](photon-recoil/forward.csv) · [Sensitivity](photon-recoil/power.csv) |
 | [Could a reflector replay flares from AU Mic?](flare-echoes/) | The 40-minute peak failed the primary test. 9.72% of randomized scans matched or exceeded it. Recovery of a 20% copy fell from 92.25% to 44.7% with timing jitter. | [Delays](flare-echoes/scan.csv) · [Controls](flare-echoes/checks.csv) · [Recovery](flare-echoes/recovery.csv) |
+| [Would an opaque disk around LAWD 37 hide a background star?](lens-shadow/) | Four Hubble sightlines rule out a face-on 3 au disk with a 0.1 au central hole. Allowing 10 mas of position error still rules out 64.0% of isotropic orientations. | [Sightlines](lens-shadow/sightlines.csv) · [Limits](lens-shadow/limits.csv) · [Error tests](lens-shadow/noise.csv) |
 
 ## How to read these results
 

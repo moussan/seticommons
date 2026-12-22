@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="560" viewBox="0 0 1100 560" role="img">
+<title>Four Hubble sightlines cross a face-on opaque disk around LAWD 37</title>
+<rect width="1100" height="560" fill="#ffffff"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="32.00" y="38.00" text-anchor="start" font-size="27" font-weight="700" fill="#112e45">When would a 3 au disk hide the background star?</text>
+<text x="32.00" y="69.00" text-anchor="start" font-size="17" font-weight="400" fill="#456277">LAWD 37   /   Hubble F814W   /   2019–20</text>
+<path d="M32.00 88.00 L1068.00 88.00" stroke="#d4e0e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="32.00" y="123.00" text-anchor="start" font-size="20" font-weight="700" fill="#112e45">A   Face-on view</text>
+<text x="576.00" y="123.00" text-anchor="start" font-size="20" font-weight="700" fill="#112e45">B   What changes as the disk tilts?</text>
+<text x="32.00" y="150.00" text-anchor="start" font-size="16" font-weight="400" fill="#456277">Epoch numbers mark the detected rays.</text>
+<text x="576.00" y="150.00" text-anchor="start" font-size="16" font-weight="400" fill="#456277">Share of sky position angles ruled out at each tilt</text>
+<path d="M533.00 109.00 L533.00 495.00" stroke="#d4e0e6" stroke-width="1" stroke-dasharray="none"/>
+<circle cx="257.00" cy="339.00" r="132" fill="#fff0e6" stroke="#ad3c1a" stroke-width="2"/>
+<path d="M125.00 176.20 L125.00 471.00" stroke="#d4e0e6" stroke-width="1" stroke-dasharray="none"/>
+<path d="M81.00 207.00 L433.00 207.00" stroke="#d4e0e6" stroke-width="1" stroke-dasharray="none"/>
+<path d="M169.00 176.20 L169.00 471.00" stroke="#d4e0e6" stroke-width="1" stroke-dasharray="none"/>
+<path d="M81.00 251.00 L433.00 251.00" stroke="#d4e0e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="169.00" y="493.00" text-anchor="middle" font-size="15" font-weight="400" fill="#456277">-2</text>
+<text x="69.00" y="432.00" text-anchor="end" font-size="15" font-weight="400" fill="#456277">-2</text>
+<path d="M213.00 176.20 L213.00 471.00" stroke="#d4e0e6" stroke-width="1" stroke-dasharray="none"/>
+<path d="M81.00 295.00 L433.00 295.00" stroke="#d4e0e6" stroke-width="1" stroke-dasharray="none"/>
+<path d="M257.00 176.20 L257.00 471.00" stroke="#d4e0e6" stroke-width="1" stroke-dasharray="none"/>
+<path d="M81.00 339.00 L433.00 339.00" stroke="#d4e0e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="257.00" y="493.00" text-anchor="middle" font-size="15" font-weight="400" fill="#456277">0</text>
+<text x="69.00" y="344.00" text-anchor="end" font-size="15" font-weight="400" fill="#456277">0</text>
+<path d="M301.00 176.20 L301.00 471.00" stroke="#d4e0e6" stroke-width="1" stroke-dasharray="none"/>
+<path d="M81.00 383.00 L433.00 383.00" stroke="#d4e0e6" stroke-width="1" stroke-dasharray="none"/>
+<path d="M345.00 176.20 L345.00 471.00" stroke="#d4e0e6" stroke-width="1" stroke-dasharray="none"/>
+<path d="M81.00 427.00 L433.00 427.00" stroke="#d4e0e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="345.00" y="493.00" text-anchor="middle" font-size="15" font-weight="400" fill="#456277">2</text>
+<text x="69.00" y="256.00" text-anchor="end" font-size="15" font-weight="400" fill="#456277">2</text>
+<path d="M389.00 176.20 L389.00 471.00" stroke="#d4e0e6" stroke-width="1" stroke-dasharray="none"/>
+<path d="M81.00 471.00 L433.00 471.00" stroke="#d4e0e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="82.00" y="194.00" text-anchor="start" font-size="14" font-weight="400" fill="#456277">N (au)</text>
+<text x="434.00" y="492.00" text-anchor="end" font-size="14" font-weight="400" fill="#456277">W (au)</text>
+<circle cx="257.00" cy="339.00" r="4.4" fill="white" stroke="#112e45" stroke-width="1.5"/>
+<text x="257.00" y="369.00" text-anchor="middle" font-size="15" font-weight="700" fill="#112e45">LAWD 37</text>
+<text x="257.00" y="434.00" text-anchor="middle" font-size="17" font-weight="700" fill="#ad3c1a">3 au</text>
+<circle cx="107.75" cy="298.30" r="6.5" fill="#006d68" stroke="white" stroke-width="1.5"/>
+<text x="89.75" y="301.30" text-anchor="middle" font-size="17" font-weight="700" fill="#006d68">2</text>
+<circle cx="187.22" cy="279.21" r="6.5" fill="#ad3c1a" stroke="white" stroke-width="1.5"/>
+<text x="172.22" y="270.21" text-anchor="middle" font-size="17" font-weight="700" fill="#ad3c1a">3</text>
+<circle cx="249.77" cy="252.13" r="6.5" fill="#ad3c1a" stroke="white" stroke-width="1.5"/>
+<text x="236.77" y="275.13" text-anchor="middle" font-size="17" font-weight="700" fill="#ad3c1a">5</text>
+<circle cx="265.32" cy="244.34" r="6.5" fill="#ad3c1a" stroke="white" stroke-width="1.5"/>
+<text x="280.32" y="256.34" text-anchor="middle" font-size="17" font-weight="700" fill="#ad3c1a">6</text>
+<circle cx="307.19" cy="219.35" r="6.5" fill="#ad3c1a" stroke="white" stroke-width="1.5"/>
+<text x="321.19" y="211.35" text-anchor="middle" font-size="17" font-weight="700" fill="#ad3c1a">7</text>
+<circle cx="420.09" cy="191.04" r="6.5" fill="#006d68" stroke="white" stroke-width="1.5"/>
+<text x="437.09" y="197.04" text-anchor="middle" font-size="17" font-weight="700" fill="#006d68">8</text>
+<path d="M635.00 455.00 L1049.00 455.00" stroke="#d4e0e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="623.00" y="460.00" text-anchor="end" font-size="15" font-weight="400" fill="#456277">0%</text>
+<path d="M635.00 392.50 L1049.00 392.50" stroke="#d4e0e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="623.00" y="397.50" text-anchor="end" font-size="15" font-weight="400" fill="#456277">25%</text>
+<path d="M635.00 330.00 L1049.00 330.00" stroke="#d4e0e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="623.00" y="335.00" text-anchor="end" font-size="15" font-weight="400" fill="#456277">50%</text>
+<path d="M635.00 267.50 L1049.00 267.50" stroke="#d4e0e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="623.00" y="272.50" text-anchor="end" font-size="15" font-weight="400" fill="#456277">75%</text>
+<path d="M635.00 205.00 L1049.00 205.00" stroke="#d4e0e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="623.00" y="210.00" text-anchor="end" font-size="15" font-weight="400" fill="#456277">100%</text>
+<path d="M635.00 455.00 L635.00 205.00" stroke="#d4e0e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="635.00" y="478.00" text-anchor="middle" font-size="15" font-weight="400" fill="#456277">0°</text>
+<path d="M704.00 455.00 L704.00 205.00" stroke="#d4e0e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="704.00" y="478.00" text-anchor="middle" font-size="15" font-weight="400" fill="#456277">15°</text>
+<path d="M773.00 455.00 L773.00 205.00" stroke="#d4e0e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="773.00" y="478.00" text-anchor="middle" font-size="15" font-weight="400" fill="#456277">30°</text>
+<path d="M842.00 455.00 L842.00 205.00" stroke="#d4e0e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="842.00" y="478.00" text-anchor="middle" font-size="15" font-weight="400" fill="#456277">45°</text>
+<path d="M911.00 455.00 L911.00 205.00" stroke="#d4e0e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="911.00" y="478.00" text-anchor="middle" font-size="15" font-weight="400" fill="#456277">60°</text>
+<path d="M980.00 455.00 L980.00 205.00" stroke="#d4e0e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="980.00" y="478.00" text-anchor="middle" font-size="15" font-weight="400" fill="#456277">75°</text>
+<path d="M1049.00 455.00 L1049.00 205.00" stroke="#d4e0e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="1049.00" y="478.00" text-anchor="middle" font-size="15" font-weight="400" fill="#456277">90°</text>
+<text x="842.00" y="502.00" text-anchor="middle" font-size="15" font-weight="400" fill="#456277">Inclination from face-on</text>
+<polyline points="635.0,205.00 639.6,205.00 644.2,205.00 648.8,205.00 653.4,205.00 658.0,205.00 662.6,205.00 667.2,205.00 671.8,205.00 676.4,205.00 681.0,205.00 685.6,205.00 690.2,205.00 694.8,205.00 699.4,205.00 704.0,205.00 708.6,205.00 713.2,205.00 717.8,205.00 722.4,205.00 727.0,205.00 731.6,205.00 736.2,205.00 740.8,205.00 745.4,205.00 750.0,205.00 754.6,205.00 759.2,205.00 763.8,205.00 768.4,205.00 773.0,205.00 777.6,205.00 782.2,205.00 786.8,205.00 791.4,205.00 796.0,205.00 800.6,205.00 805.2,205.00 809.8,205.00 814.4,205.00 819.0,205.00 823.6,205.00 828.2,205.00 832.8,205.00 837.4,205.00 842.0,205.00 846.6,205.00 851.2,205.00 855.8,205.00 860.4,235.94 865.0,265.58 869.6,276.99 874.2,286.47 878.8,294.78 883.4,302.27 888.0,309.14 892.6,315.86 897.2,322.77 901.8,329.21 906.4,335.27 911.0,341.01 915.6,346.45 920.2,351.65 924.8,356.64 929.4,361.43 934.0,365.36 938.6,370.22 943.2,376.35 947.8,382.32 952.4,388.33 957.0,395.36 961.6,402.20 966.2,407.54 970.8,412.78 975.4,417.93 980.0,422.99 984.6,426.39 989.2,429.58 993.8,432.73 998.4,435.84 1003.0,438.92 1007.6,441.97 1012.2,444.99 1016.8,447.99 1021.4,450.97 1026.0,453.93 1030.6,455.00 1035.2,455.00 1039.8,455.00 1044.4,455.00 1049.0,455.00" fill="none" stroke="#006d68" stroke-width="4" stroke-dasharray="8 5"/>
+<path d="M833.00 177.00 L866.00 177.00" stroke="#006d68" stroke-width="4" stroke-dasharray="8 5"/>
+<text x="874.00" y="182.00" text-anchor="start" font-size="15" font-weight="700" fill="#006d68">Two or more</text>
+<polyline points="635.0,205.00 639.6,205.00 644.2,205.00 648.8,205.00 653.4,205.00 658.0,205.00 662.6,205.00 667.2,205.00 671.8,205.00 676.4,205.00 681.0,205.00 685.6,205.00 690.2,205.00 694.8,205.00 699.4,205.00 704.0,205.00 708.6,205.00 713.2,205.00 717.8,205.00 722.4,205.00 727.0,205.00 731.6,205.00 736.2,205.00 740.8,205.00 745.4,205.00 750.0,205.00 754.6,205.00 759.2,205.00 763.8,205.00 768.4,205.00 773.0,205.00 777.6,205.00 782.2,205.00 786.8,205.00 791.4,205.00 796.0,205.00 800.6,205.00 805.2,205.00 809.8,205.00 814.4,205.00 819.0,205.00 823.6,205.00 828.2,205.00 832.8,205.00 837.4,205.00 842.0,205.00 846.6,205.00 851.2,205.00 855.8,205.00 860.4,205.00 865.0,208.93 869.6,221.20 874.2,231.37 878.8,240.24 883.4,248.21 888.0,255.48 892.6,261.84 897.2,267.16 901.8,272.22 906.4,277.04 911.0,281.67 915.6,286.11 920.2,290.38 924.8,294.51 929.4,298.50 934.0,302.37 938.6,306.13 943.2,309.79 947.8,313.36 952.4,316.66 957.0,318.73 961.6,321.86 966.2,327.44 970.8,332.92 975.4,338.30 980.0,343.59 984.6,350.40 989.2,357.28 993.8,364.06 998.4,370.77 1003.0,377.40 1007.6,383.97 1012.2,390.49 1016.8,396.96 1021.4,403.39 1026.0,409.78 1030.6,418.02 1035.2,427.30 1039.8,436.55 1044.4,445.78 1049.0,455.00" fill="none" stroke="#ad3c1a" stroke-width="4" stroke-dasharray="none"/>
+<path d="M635.00 177.00 L668.00 177.00" stroke="#ad3c1a" stroke-width="4" stroke-dasharray="none"/>
+<text x="676.00" y="182.00" text-anchor="start" font-size="15" font-weight="700" fill="#ad3c1a">One or more</text>
+<circle cx="911.00" cy="281.67" r="5" fill="#ad3c1a" stroke="none" stroke-width="1"/>
+<path d="M871.00 281.67 L904.00 281.67" stroke="#ad3c1a" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="865.00" y="286.67" text-anchor="end" font-size="16" font-weight="700" fill="#ad3c1a">69.3% at 60°</text>
+<path d="M32.00 514.00 L1068.00 514.00" stroke="#d4e0e6" stroke-width="1" stroke-dasharray="none"/>
+<text x="32.00" y="542.00" text-anchor="start" font-size="15" font-weight="400" fill="#456277">Epochs 1 and 9 lie beyond 8 au. Epoch 4 was rejected.</text>
+<text x="576.00" y="542.00" text-anchor="start" font-size="15" font-weight="400" fill="#456277">Two blocked rays keep the test valid if one is lost.</text>
+</g></svg>
