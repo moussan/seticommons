@@ -1,0 +1,7 @@
+# Can sunlight provide the full acceleration vector?
+
+This is a retrospective test of the seven rows in Table 1 of Seligman et al., arXiv 2212.08115v2. Plan written after reading the paper and data and before evaluating any numerical limits. Keep all newer orbital fits and additional objects out of the test.
+
+Test a device that steers sunlight to reproduce the three fitted components together, with zero other forces beyond those already modeled. Compare an arbitrarily efficient photon redirector to a single flat specular mirror. Use conservation of photon momentum at one au with no additional power, stored energy or expelled mass. For each geometry find the least available area per unit mass allowed by the full vector. Use a simultaneous 95% Gaussian box for 21 formal errors without assuming correlations. Protect the printed precision. Check numerical minima independently. Use the table radii, the smallest when a range is given, and a reference bulk density of 1000 kg/m^3. Test a total area allowance equal to one disk of that radius and then ten disks. Vary errors, density and radius. Distinguish effective collecting area from physical mirror area.
+
+Simulate false rejections at a photon boundary and power against added nonradial thrust. Include an ordinary outflow comparison. No claim of an actual device, robust object classification, new astrometry or selection-corrected survey. Existing radial light-sail searches are context, not a request to survey the JPL catalog again.
