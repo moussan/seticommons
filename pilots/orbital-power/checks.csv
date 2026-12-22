@@ -1,0 +1,14 @@
+quantity,value
+speed_projected_orbit_m_s,301724.0327
+fractional_speed_discrepancy,-1.309685663e-05
+eq19_fractional_discrepancy,-4.184915237e-07
+quadrupole_pdot,-1.247810346e-12
+reconstructed_ratio,0.9999631359
+reconstructed_minus_published_ppm,0.1359154752
+mass_term_at_I_1e38,2.270388194e-17
+implied_inertia_kg_m2,1.277314605e+38
+fixed_beam_max_abs_doppler_pdot,7.25e-20
+largest_apsidal_change_over_formal_sigma,1.801664462e-05
+largest_edot_over_formal_sigma,1.087889466e-06
+first_quarter_delay_boundary_s,1598.484516
+aligned_work_identity_ratio,1

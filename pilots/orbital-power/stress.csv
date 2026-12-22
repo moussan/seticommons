@@ -1,0 +1,13 @@
+case,residual_ppm,sigma_ppm,luminosity_factor,upper95_signed_f,reject_aligned_0.005
+baseline,-37,63,1,0.002061113589,yes
+weak_spin,-37,63,0.8620689655,0.002390891763,yes
+strong_spin,-37,63,1.137931034,0.001811281639,yes
+alternative_ratio_prior,-42,64,1,0.001957319863,yes
+double_error,-37,126,1,0.00526684724,no
+triple_error,-37,189,1,0.008472580892,no
+omit_external,97.63404783,63,1,0.006226109057,no
+omit_shklovskii,-174.8396204,63,1,-0.002203048438,yes
+omit_galactic,235.4736682,63,1,0.01049027108,no
+omit_mass_loss,-60.24040111,63,1,0.001342156038,yes
+external_plus_2sigma,-19.36935088,63,1,0.002606529662,yes
+external_minus_2sigma,-54.63064912,63,1,0.001515697516,yes
