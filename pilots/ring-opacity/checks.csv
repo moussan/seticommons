@@ -1,0 +1,9 @@
+quantity,value
+channel_checks,72
+consistent_with_both_roundings,72
+max_projection_error_times_1e15,5.32907052
+area_nearly_flat,0.21929195
+area_upright,0.05721466
+feasible_sum,0.27650660
+dual_floor,1.00039993
+simple_upper,0.27662257
