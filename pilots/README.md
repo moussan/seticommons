@@ -28,6 +28,10 @@ What would a proposed technology have to leave behind, and could ordinary astrop
 | [Could a pulsar brake its own orbit?](orbital-power/) | The Double Pulsar allows a forward beam of up to 0.206% of spin-down power at the nominal one-sided 95% limit. A 0.5% beam fits if turned 70° away from the velocity. Separate J1757 timing data are too imprecise to repeat the exclusion (113 ppm predicted vs 379 ppm formal error). | [Power](orbital-power/budget.csv) · [Steering](orbital-power/orbits.csv) · [Simulations](orbital-power/trials.csv) · [Cross-system validation and manuscript](orbital-power/cross-system/) |
 | [Could a collector at Io draw a steady 500 GW?](io-power/) | Across 1,050 southern auroral samples, the fixed draw exceeds one model’s budget 36 times and another’s zero times. A 70% draw fits both under optimistic energy conversion. | [Models](io-power/models.csv) · [Storage](io-power/dispatch.csv) · [Simulations](io-power/trials.csv) |
 
+## Research in progress
+
+- [Mars seasonal oxygen source and co-product screen](mars-oxygen-checkpoint/): published summaries imply about 370 ppm extra O₂ in MY33; equal CO retention predicts 740 ppm CO. Individual data unavailable during archive outage, so this is a conditional budget and sensitivity checkpoint, **not a completed validation or submission**.
+
 ## How to read these results
 
 The work on this branch is exploratory. Each directory includes code, input provenance, assumptions and checks. A match to one prediction can have natural explanations. Independent measurements and a separate test are essential before interpreting an anomaly.
