@@ -1,0 +1,66 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="548" viewBox="0 0 1000 548" role="img" aria-labelledby="title desc">
+<title id="title">The frequency-pair result depends on which detections are retained</title>
+<desc id="desc">The primary score is at the ninth percentile of the shuffle distribution. Excluding three flagged bursts moves it to the ninety-first percentile. Simulations show that even an ideal signal degrades rapidly as detections are lost.</desc>
+<rect width="1000" height="548" fill="#f8fafb"/>
+<g font-family="DejaVu Sans,Arial,sans-serif" fill="#182F45">
+<text x="36" y="45" font-size="30" font-weight="bold">Which bursts make a pair?</text>
+<text x="36" y="77" font-size="18" >Two CHIME repeaters provided enough detections for the test. Selection changed the result.</text>
+<path d="M36,98 L962,98" stroke="#bacbd3" stroke-width="1"/>
+<text x="36" y="136" font-size="20" font-weight="bold">Where the observed score falls</text>
+<text x="36" y="162" font-size="16" >Percentile among shuffled orders</text>
+<text x="635" y="136" font-size="20" font-weight="bold">Losing pulses breaks pairs</text>
+<text x="635" y="162" font-size="16" >Simulated signals below a fixed cutoff</text>
+<path d="M231,189 L231,445" stroke="#cddde3" stroke-width="1"/>
+<text x="231" y="465" font-size="14" text-anchor="middle">0%</text>
+<path d="M384.5,189 L384.5,445" stroke="#cddde3" stroke-width="1"/>
+<text x="384.5" y="465" font-size="14" text-anchor="middle">50%</text>
+<path d="M538,189 L538,445" stroke="#cddde3" stroke-width="1"/>
+<text x="538" y="465" font-size="14" text-anchor="middle">100%</text>
+<text x="36" y="207" font-size="16" font-weight="bold">Primary</text>
+<path d="M231,202 L538,202" stroke="#d8e2e8" stroke-width="1"/>
+<circle cx="258.56246" cy="202" r="6.5" fill="#0A7064"/>
+<text x="270.56246" y="207" font-size="14" fill="#0A7064">9.0%</text>
+<text x="36" y="245" font-size="16" >405–795 MHz</text>
+<path d="M231,240 L538,240" stroke="#d8e2e8" stroke-width="1"/>
+<circle cx="258.81113" cy="240" r="6.5" fill="#355974"/>
+<text x="270.81113" y="245" font-size="14" fill="#355974">9.1%</text>
+<text x="36" y="283" font-size="16" >Single component</text>
+<path d="M231,278 L538,278" stroke="#d8e2e8" stroke-width="1"/>
+<circle cx="334.28708" cy="278" r="6.5" fill="#355974"/>
+<text x="346.28708" y="283" font-size="14" fill="#355974">33.6%</text>
+<text x="36" y="321" font-size="16" >Omit 20180916B</text>
+<path d="M231,316 L538,316" stroke="#d8e2e8" stroke-width="1"/>
+<circle cx="254.44866" cy="316" r="6.5" fill="#355974"/>
+<text x="266.44866" y="321" font-size="14" fill="#355974">7.6%</text>
+<text x="36" y="359" font-size="16" >Linear frequency</text>
+<path d="M231,354 L538,354" stroke="#d8e2e8" stroke-width="1"/>
+<circle cx="276.35004" cy="354" r="6.5" fill="#355974"/>
+<text x="288.35004" y="359" font-size="14" fill="#355974">14.8%</text>
+<text x="36" y="397" font-size="16" font-weight="bold">Unflagged only</text>
+<path d="M231,392 L538,392" stroke="#d8e2e8" stroke-width="1"/>
+<circle cx="510.42833" cy="392" r="6.5" fill="#AF491A"/>
+<text x="522.42833" y="397" font-size="14" fill="#AF491A">91.0%</text>
+<text x="36" y="435" font-size="16" >Include 800.2 MHz</text>
+<path d="M231,430 L538,430" stroke="#d8e2e8" stroke-width="1"/>
+<circle cx="239.53767" cy="430" r="6.5" fill="#355974"/>
+<text x="251.53767" y="435" font-size="14" fill="#355974">2.8%</text>
+<path d="M602,119 L602,474" stroke="#bacbd3" stroke-width="1"/>
+<text x="635" y="205" font-size="15" >100% retained</text>
+<text x="961" y="205" font-size="16" text-anchor="end" font-weight="bold">100.0%</text>
+<path d="M635,224 L961,224" stroke="#d8e2e8" stroke-width="12"/>
+<path d="M635,224 L961.0,224" stroke="#0a7064" stroke-width="12"/>
+<text x="635" y="273" font-size="15" >75% retained</text>
+<text x="961" y="273" font-size="16" text-anchor="end" font-weight="bold">35.4%</text>
+<path d="M635,292 L961,292" stroke="#d8e2e8" stroke-width="12"/>
+<path d="M635,292 L750.5507,292" stroke="#0a7064" stroke-width="12"/>
+<text x="635" y="341" font-size="15" >50% retained</text>
+<text x="961" y="341" font-size="16" text-anchor="end" font-weight="bold">12.7%</text>
+<path d="M635,360 L961,360" stroke="#d8e2e8" stroke-width="12"/>
+<path d="M635,360 L676.3531,360" stroke="#0a7064" stroke-width="12"/>
+<text x="635" y="409" font-size="15" >25% retained</text>
+<text x="961" y="409" font-size="16" text-anchor="end" font-weight="bold">3.8%</text>
+<path d="M635,428 L961,428" stroke="#d8e2e8" stroke-width="12"/>
+<path d="M635,428 L647.3228,428" stroke="#0a7064" stroke-width="12"/>
+<text x="36" y="505" font-size="16" >Lower percentiles favor pairing. The primary test needed 1% or less to trigger follow-up.</text>
+<text x="36" y="529" font-size="15" >The simulation uses an idealized model and a separate benchmark calibrated on independent draws.</text>
+</g></svg>

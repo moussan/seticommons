@@ -8,6 +8,7 @@ What would a proposed technology have to leave behind, and could ordinary astrop
 | --- | --- | --- |
 | [Metals without their minerals?](white-dwarfs/) | In 25 of 37 white dwarfs, even expanded abundance limits rule out a specific alloy as the source of half the iron under fresh mixing. No object passed the full screen. | [Methods](white-dwarfs/Research-Note.md) · [37 stars](white-dwarfs/bounds.csv) · [Controls](white-dwarfs/simulations.csv) |
 | [Could seven orbiting screens look like one planet?](seven-transits/) | The only star with both the predicted density discrepancy and enough timings failed its late timing test. Across 72 hosts, no lead passed. | [72 hosts](seven-transits/observed.csv) · [Recovery](seven-transits/injections.csv) · [Queries](seven-transits/inputs.json) |
+| [Can a pair of radio bursts keep a fixed mean plasma delay?](paired-frequencies/) | For 28 events across two repeaters, 8.98% of shuffled orders matched or improved the score. Removing three flagged detections changed that to 91.02%. | [Scores](paired-frequencies/results.csv) · [Burst IDs](paired-frequencies/sources.csv) · [Missed pulses](paired-frequencies/missing.csv) |
 
 ## How to read these results
 
