@@ -1,0 +1,8 @@
+scenario_not_measured,C_orbital_pdot,signed_excess_ppm,upper_f_if_C_known_exactly,lower_f_if_C_known_exactly,excludes_benchmark_if_C_known_exactly
+illustrative_minus_2e-14,-2e-14,-2297.22736693,-0.0735244847574,-0.128332094808,1
+illustrative_minus_1e-14,-1e-14,-401.265970394,0.0098244425575,-0.0452645946235,0
+zero_residual_required_C,-7.88357520819e-15,0,0.027574485044,-0.027574485044,0
+benchmark_required_C,-7.28722429793e-15,113.065830464,0.0325829405533,-0.0225829405533,0
+illustrative_minus_5e-15,-5e-15,546.714727874,0.0518207186499,-0.00341011869386,0
+omit_kinematic_correction,0,1494.69542614,0.0940337510019,0.0386603816192,0
+illustrative_plus_1e-14,1e-14,3390.65682268,0.179116831801,0.12345617993,0

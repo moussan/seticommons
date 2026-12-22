@@ -1,0 +1,13 @@
+uncertainty_scenario,sigma_Pdot,truth,trials,extra_decay_flags,flag_percent,analytic_flag_percent,benchmark_excluded,exclude_percent,analytic_exclude_percent
+formal_only,2e-15,zero,250000,12449,4.9796,5,22325,8.93,8.88604179135
+formal_only,2e-15,fixed_brake,250000,22227,8.8908,8.88604179135,12419,4.9676,5
+formal_only,2e-15,equal_work_natural_drag,250000,22227,8.8908,8.88604179135,12419,4.9676,5
+twice_formal,4e-15,zero,250000,12449,4.9796,5,16857,6.7428,6.72838745717
+twice_formal,4e-15,fixed_brake,250000,16860,6.744,6.72838745717,12419,4.9676,5
+twice_formal,4e-15,equal_work_natural_drag,250000,16860,6.744,6.72838745717,12419,4.9676,5
+ten_times_formal,2e-14,zero,250000,12449,4.9796,5,13198,5.2792,5.31392322354
+ten_times_formal,2e-14,fixed_brake,250000,13220,5.288,5.31392322354,12419,4.9676,5
+ten_times_formal,2e-14,equal_work_natural_drag,250000,13220,5.288,5.31392322354,12419,4.9676,5
+90pct_target_precision,2.03012062424e-16,zero,250000,12449,4.9796,5,224979,89.9916,90
+90pct_target_precision,2.03012062424e-16,fixed_brake,250000,224922,89.9688,90,12419,4.9676,5
+90pct_target_precision,2.03012062424e-16,equal_work_natural_drag,250000,224922,89.9688,90,12419,4.9676,5
