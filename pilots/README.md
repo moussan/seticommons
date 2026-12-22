@@ -20,6 +20,7 @@ What would a proposed technology have to leave behind, and could ordinary astrop
 | [Would an opaque disk around LAWD 37 hide a background star?](lens-shadow/) | Four Hubble sightlines rule out a face-on 3 au disk with a 0.1 au central hole. Allowing 10 mas of position error still rules out 64.0% of isotropic orientations. | [Sightlines](lens-shadow/sightlines.csv) · [Limits](lens-shadow/limits.csv) · [Error tests](lens-shadow/noise.csv) |
 | [Could stored heat hide an asteroid eclipse?](asteroid-heat/) | At 10–13 µm the pair dimmed by 11.9%. Allowing for rotation raises the upper limit on retained brightness from 97.27% to 98.85%, leaving the 98% model unresolved. | [Spectral bands](asteroid-heat/bands.csv) · [Passive cooling](asteroid-heat/passive.csv) · [Error trials](asteroid-heat/trials.csv) |
 | [Could a reflector dominate an asteroid’s radar echo?](radar-polarization/) | A narrow reflector supplying half the same-sense echo conflicts with two of three tracks. Only the first exclusion survives the combined stress test. | [Limits](radar-polarization/limits.csv) · [Doppler scan](radar-polarization/windows.csv) · [Simulations](radar-polarization/injections.csv) |
+| [Could a two-color beam light Hanny’s Voorwerp?](nebula-beam/) | A steady beam with 10 hard photons per 100 soft photons falls short of the 16.6 required in the reference model. A fading source can evade the test. | [Bounds](nebula-beam/bounds.csv) · [Echo model](nebula-beam/echo.csv) · [Error trials](nebula-beam/power.csv) |
 
 ## How to read these results
 
