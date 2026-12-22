@@ -1,0 +1,7 @@
+error_model,beacon_mJy,minimum_background_fraction,bottleneck_GHz,bottleneck_day,permitted_at_unit_cap
+central,500,0.1737216159,215.1,2017-04-07,1
+central,1000,0.5914934513,215.1,2017-04-07,1
+central,1500,1.4710242840,215.1,2017-04-07,0
+stress,500,0.1178215405,215.1,2017-04-07,1
+stress,1000,0.4520463162,215.1,2017-04-07,1
+stress,1500,1.0713825312,215.1,2017-04-07,0
