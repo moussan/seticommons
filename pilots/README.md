@@ -16,6 +16,7 @@ What would a proposed technology have to leave behind, and could ordinary astrop
 | [Could a collector tap a black hole during a merger?](merger-energy/) | GW150914 fits zero or half depletion of the predicted rotational energy. The late ringdown permits up to 69.9% and the peak fit permits 88.2%. | [Limits](merger-energy/envelope.csv) · [Examples](merger-energy/examples.csv) · [Noise tests](merger-energy/overlap.csv) |
 | [Could a laser hide one sodium line during transit?](sodium-doublet/) | No significant reversal in ten planets. Only WASP-189 b disfavors 75% filling in both reductions, and only for emission matching the absorption profile. | [Limits](sodium-doublet/stable.csv) · [Width tests](sodium-doublet/profiles.csv) · [False alarms](sodium-doublet/families.csv) |
 | [Can redirected sunlight account for the motion of dark comets?](photon-recoil/) | At the reference masses, two of seven bodies need more than one disk of sunlight even with ideal redirection. A flat mirror fails for a third. | [Limits](photon-recoil/limits.csv) · [Radial tests](photon-recoil/forward.csv) · [Sensitivity](photon-recoil/power.csv) |
+| [Could a reflector replay flares from AU Mic?](flare-echoes/) | The 40-minute peak failed the primary test. 9.72% of randomized scans matched or exceeded it. Recovery of a 20% copy fell from 92.25% to 44.7% with timing jitter. | [Delays](flare-echoes/scan.csv) · [Controls](flare-echoes/checks.csv) · [Recovery](flare-echoes/recovery.csv) |
 
 ## How to read these results
 

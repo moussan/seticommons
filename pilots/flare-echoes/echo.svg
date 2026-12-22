@@ -1,0 +1,153 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 620" width="1120" height="620" role="img" aria-labelledby="title desc">
+<title id="title">AU Mic flare echo search</title>
+<desc id="desc">Both reductions peak at 40 minutes. Only aperture flux passes its scan threshold. Recovery at 20 percent falls from 92 to 45 percent with timing jitter.</desc>
+<rect width="1120" height="620" fill="#fafaf6"/>
+<text x="34.00" y="46.00" font-size="29" fill="#162f46" font-weight="700" font-family="DejaVu Sans, sans-serif" text-anchor="start">AU Mic   /   A 40-minute peak fails the primary test</text>
+<text x="34.00" y="83.00" font-size="18" fill="#465e6d" font-weight="400" font-family="DejaVu Sans, sans-serif" text-anchor="start">Seven flare candidates in TESS Sector 1. Both reductions use the same exposures.</text>
+<path d="M34.00 105.00 L1086.00 105.00" stroke="#cbd5d8" stroke-width="1" stroke-dasharray="none"/>
+<path d="M570.00 127.00 L570.00 579.00" stroke="#cbd5d8" stroke-width="1" stroke-dasharray="none"/>
+<text x="34.00" y="148.00" font-size="21" fill="#162f46" font-weight="700" font-family="DejaVu Sans, sans-serif" text-anchor="start">Echo score by delay</text>
+<text x="34.00" y="179.00" font-size="16" fill="#006958" font-weight="700" font-family="DejaVu Sans, sans-serif" text-anchor="start">Corrected flux</text>
+<text x="211.00" y="179.00" font-size="16" fill="#ad4414" font-weight="700" font-family="DejaVu Sans, sans-serif" text-anchor="start">Aperture flux</text>
+<path d="M83.00 505.00 L525.20 505.00" stroke="#cad3d4" stroke-width="1" stroke-dasharray="none"/>
+<text x="69.00" y="510.00" font-size="15" fill="#465e6d" font-weight="400" font-family="DejaVu Sans, sans-serif" text-anchor="end">-1</text>
+<path d="M83.00 407.00 L525.20 407.00" stroke="#465e6d" stroke-width="1" stroke-dasharray="none"/>
+<text x="69.00" y="412.00" font-size="15" fill="#465e6d" font-weight="400" font-family="DejaVu Sans, sans-serif" text-anchor="end">0</text>
+<path d="M83.00 309.00 L525.20 309.00" stroke="#cad3d4" stroke-width="1" stroke-dasharray="none"/>
+<text x="69.00" y="314.00" font-size="15" fill="#465e6d" font-weight="400" font-family="DejaVu Sans, sans-serif" text-anchor="end">1</text>
+<path d="M83.00 211.00 L525.20 211.00" stroke="#cad3d4" stroke-width="1" stroke-dasharray="none"/>
+<text x="69.00" y="216.00" font-size="15" fill="#465e6d" font-weight="400" font-family="DejaVu Sans, sans-serif" text-anchor="end">2</text>
+<text x="83.00" y="530.00" font-size="15" fill="#465e6d" font-weight="400" font-family="DejaVu Sans, sans-serif" text-anchor="middle">30</text>
+<text x="156.70" y="530.00" font-size="15" fill="#465e6d" font-weight="400" font-family="DejaVu Sans, sans-serif" text-anchor="middle">40</text>
+<text x="230.40" y="530.00" font-size="15" fill="#465e6d" font-weight="400" font-family="DejaVu Sans, sans-serif" text-anchor="middle">50</text>
+<text x="304.10" y="530.00" font-size="15" fill="#465e6d" font-weight="400" font-family="DejaVu Sans, sans-serif" text-anchor="middle">60</text>
+<text x="377.80" y="530.00" font-size="15" fill="#465e6d" font-weight="400" font-family="DejaVu Sans, sans-serif" text-anchor="middle">70</text>
+<text x="451.50" y="530.00" font-size="15" fill="#465e6d" font-weight="400" font-family="DejaVu Sans, sans-serif" text-anchor="middle">80</text>
+<text x="525.20" y="530.00" font-size="15" fill="#465e6d" font-weight="400" font-family="DejaVu Sans, sans-serif" text-anchor="middle">90</text>
+<path d="M156.70 211.00 L156.70 505.00" stroke="#465e6d" stroke-width="1" stroke-dasharray="3 5"/>
+<path d="M83.00 434.42 L97.74 379.04" stroke="#ad4414" stroke-width="2.4" stroke-dasharray="none"/>
+<path d="M97.74 379.04 L112.48 471.86" stroke="#ad4414" stroke-width="2.4" stroke-dasharray="none"/>
+<path d="M112.48 471.86 L127.22 458.75" stroke="#ad4414" stroke-width="2.4" stroke-dasharray="none"/>
+<path d="M127.22 458.75 L141.96 384.93" stroke="#ad4414" stroke-width="2.4" stroke-dasharray="none"/>
+<path d="M141.96 384.93 L156.70 231.57" stroke="#ad4414" stroke-width="2.4" stroke-dasharray="none"/>
+<path d="M156.70 231.57 L171.44 353.01" stroke="#ad4414" stroke-width="2.4" stroke-dasharray="none"/>
+<path d="M171.44 353.01 L186.18 406.38" stroke="#ad4414" stroke-width="2.4" stroke-dasharray="none"/>
+<path d="M186.18 406.38 L200.92 367.63" stroke="#ad4414" stroke-width="2.4" stroke-dasharray="none"/>
+<path d="M200.92 367.63 L215.66 345.83" stroke="#ad4414" stroke-width="2.4" stroke-dasharray="none"/>
+<path d="M215.66 345.83 L230.40 427.90" stroke="#ad4414" stroke-width="2.4" stroke-dasharray="none"/>
+<path d="M230.40 427.90 L245.14 475.14" stroke="#ad4414" stroke-width="2.4" stroke-dasharray="none"/>
+<path d="M245.14 475.14 L259.88 421.52" stroke="#ad4414" stroke-width="2.4" stroke-dasharray="none"/>
+<path d="M259.88 421.52 L274.62 422.62" stroke="#ad4414" stroke-width="2.4" stroke-dasharray="none"/>
+<path d="M274.62 422.62 L289.36 432.25" stroke="#ad4414" stroke-width="2.4" stroke-dasharray="none"/>
+<path d="M289.36 432.25 L304.10 418.56" stroke="#ad4414" stroke-width="2.4" stroke-dasharray="none"/>
+<path d="M304.10 418.56 L318.84 438.03" stroke="#ad4414" stroke-width="2.4" stroke-dasharray="none"/>
+<path d="M318.84 438.03 L333.58 379.72" stroke="#ad4414" stroke-width="2.4" stroke-dasharray="none"/>
+<path d="M333.58 379.72 L348.32 362.17" stroke="#ad4414" stroke-width="2.4" stroke-dasharray="none"/>
+<path d="M348.32 362.17 L363.06 446.84" stroke="#ad4414" stroke-width="2.4" stroke-dasharray="none"/>
+<path d="M363.06 446.84 L377.80 400.64" stroke="#ad4414" stroke-width="2.4" stroke-dasharray="none"/>
+<path d="M377.80 400.64 L392.54 435.97" stroke="#ad4414" stroke-width="2.4" stroke-dasharray="none"/>
+<path d="M392.54 435.97 L407.28 433.71" stroke="#ad4414" stroke-width="2.4" stroke-dasharray="none"/>
+<path d="M407.28 433.71 L422.02 427.18" stroke="#ad4414" stroke-width="2.4" stroke-dasharray="none"/>
+<path d="M422.02 427.18 L436.76 389.20" stroke="#ad4414" stroke-width="2.4" stroke-dasharray="none"/>
+<path d="M436.76 389.20 L451.50 338.79" stroke="#ad4414" stroke-width="2.4" stroke-dasharray="none"/>
+<path d="M451.50 338.79 L466.24 376.92" stroke="#ad4414" stroke-width="2.4" stroke-dasharray="none"/>
+<path d="M466.24 376.92 L480.98 456.81" stroke="#ad4414" stroke-width="2.4" stroke-dasharray="none"/>
+<path d="M480.98 456.81 L495.72 442.66" stroke="#ad4414" stroke-width="2.4" stroke-dasharray="none"/>
+<path d="M495.72 442.66 L510.46 406.58" stroke="#ad4414" stroke-width="2.4" stroke-dasharray="none"/>
+<path d="M510.46 406.58 L525.20 411.26" stroke="#ad4414" stroke-width="2.4" stroke-dasharray="none"/>
+<path d="M83.00 269.03 L525.20 269.03" stroke="#ad4414" stroke-width="1.6" stroke-dasharray="6 5"/>
+<circle cx="156.70" cy="231.57" r="5" fill="#ad4414"/>
+<path d="M83.00 456.55 L97.74 410.31" stroke="#006958" stroke-width="2.4" stroke-dasharray="none"/>
+<path d="M97.74 410.31 L112.48 426.24" stroke="#006958" stroke-width="2.4" stroke-dasharray="none"/>
+<path d="M112.48 426.24 L127.22 440.53" stroke="#006958" stroke-width="2.4" stroke-dasharray="none"/>
+<path d="M127.22 440.53 L141.96 390.86" stroke="#006958" stroke-width="2.4" stroke-dasharray="none"/>
+<path d="M141.96 390.86 L156.70 298.83" stroke="#006958" stroke-width="2.4" stroke-dasharray="none"/>
+<path d="M156.70 298.83 L171.44 365.61" stroke="#006958" stroke-width="2.4" stroke-dasharray="none"/>
+<path d="M171.44 365.61 L186.18 384.09" stroke="#006958" stroke-width="2.4" stroke-dasharray="none"/>
+<path d="M186.18 384.09 L200.92 399.11" stroke="#006958" stroke-width="2.4" stroke-dasharray="none"/>
+<path d="M200.92 399.11 L215.66 345.00" stroke="#006958" stroke-width="2.4" stroke-dasharray="none"/>
+<path d="M215.66 345.00 L230.40 420.17" stroke="#006958" stroke-width="2.4" stroke-dasharray="none"/>
+<path d="M230.40 420.17 L245.14 386.88" stroke="#006958" stroke-width="2.4" stroke-dasharray="none"/>
+<path d="M245.14 386.88 L259.88 425.72" stroke="#006958" stroke-width="2.4" stroke-dasharray="none"/>
+<path d="M259.88 425.72 L274.62 423.56" stroke="#006958" stroke-width="2.4" stroke-dasharray="none"/>
+<path d="M274.62 423.56 L289.36 473.42" stroke="#006958" stroke-width="2.4" stroke-dasharray="none"/>
+<path d="M289.36 473.42 L304.10 403.53" stroke="#006958" stroke-width="2.4" stroke-dasharray="none"/>
+<path d="M304.10 403.53 L318.84 461.17" stroke="#006958" stroke-width="2.4" stroke-dasharray="none"/>
+<path d="M318.84 461.17 L333.58 399.17" stroke="#006958" stroke-width="2.4" stroke-dasharray="none"/>
+<path d="M333.58 399.17 L348.32 417.69" stroke="#006958" stroke-width="2.4" stroke-dasharray="none"/>
+<path d="M348.32 417.69 L363.06 469.14" stroke="#006958" stroke-width="2.4" stroke-dasharray="none"/>
+<path d="M363.06 469.14 L377.80 371.73" stroke="#006958" stroke-width="2.4" stroke-dasharray="none"/>
+<path d="M377.80 371.73 L392.54 431.29" stroke="#006958" stroke-width="2.4" stroke-dasharray="none"/>
+<path d="M392.54 431.29 L407.28 448.07" stroke="#006958" stroke-width="2.4" stroke-dasharray="none"/>
+<path d="M407.28 448.07 L422.02 430.38" stroke="#006958" stroke-width="2.4" stroke-dasharray="none"/>
+<path d="M422.02 430.38 L436.76 369.65" stroke="#006958" stroke-width="2.4" stroke-dasharray="none"/>
+<path d="M436.76 369.65 L451.50 329.94" stroke="#006958" stroke-width="2.4" stroke-dasharray="none"/>
+<path d="M451.50 329.94 L466.24 354.65" stroke="#006958" stroke-width="2.4" stroke-dasharray="none"/>
+<path d="M466.24 354.65 L480.98 427.41" stroke="#006958" stroke-width="2.4" stroke-dasharray="none"/>
+<path d="M480.98 427.41 L495.72 464.39" stroke="#006958" stroke-width="2.4" stroke-dasharray="none"/>
+<path d="M495.72 464.39 L510.46 465.02" stroke="#006958" stroke-width="2.4" stroke-dasharray="none"/>
+<path d="M510.46 465.02 L525.20 452.04" stroke="#006958" stroke-width="2.4" stroke-dasharray="none"/>
+<path d="M83.00 253.46 L525.20 253.46" stroke="#006958" stroke-width="1.6" stroke-dasharray="6 5"/>
+<circle cx="156.70" cy="298.83" r="5" fill="#006958"/>
+<text x="303.00" y="559.00" font-size="16" fill="#162f46" font-weight="700" font-family="DejaVu Sans, sans-serif" text-anchor="middle">Delay in minutes</text>
+<text x="34.00" y="593.00" font-size="15" fill="#465e6d" font-weight="400" font-family="DejaVu Sans, sans-serif" text-anchor="start">Dashed lines mark the 99th percentiles of null scans.</text>
+<text x="603.00" y="148.00" font-size="21" fill="#162f46" font-weight="700" font-family="DejaVu Sans, sans-serif" text-anchor="start">Recovery of simulated copies</text>
+<text x="603.00" y="179.00" font-size="16" fill="#006958" font-weight="700" font-family="DejaVu Sans, sans-serif" text-anchor="start">Fixed</text>
+<text x="705.00" y="179.00" font-size="16" fill="#345ea2" font-weight="700" font-family="DejaVu Sans, sans-serif" text-anchor="start">Two missing</text>
+<text x="885.00" y="179.00" font-size="16" fill="#ad4414" font-weight="700" font-family="DejaVu Sans, sans-serif" text-anchor="start">Timing jitter</text>
+<path d="M680.00 505.00 L1065.00 505.00" stroke="#cbd5d8" stroke-width="1" stroke-dasharray="none"/>
+<text x="668.00" y="510.00" font-size="15" fill="#465e6d" font-weight="400" font-family="DejaVu Sans, sans-serif" text-anchor="end">0%</text>
+<path d="M680.00 431.50 L1065.00 431.50" stroke="#cbd5d8" stroke-width="1" stroke-dasharray="none"/>
+<text x="668.00" y="436.50" font-size="15" fill="#465e6d" font-weight="400" font-family="DejaVu Sans, sans-serif" text-anchor="end">25%</text>
+<path d="M680.00 358.00 L1065.00 358.00" stroke="#cbd5d8" stroke-width="1" stroke-dasharray="none"/>
+<text x="668.00" y="363.00" font-size="15" fill="#465e6d" font-weight="400" font-family="DejaVu Sans, sans-serif" text-anchor="end">50%</text>
+<path d="M680.00 284.50 L1065.00 284.50" stroke="#cbd5d8" stroke-width="1" stroke-dasharray="none"/>
+<text x="668.00" y="289.50" font-size="15" fill="#465e6d" font-weight="400" font-family="DejaVu Sans, sans-serif" text-anchor="end">75%</text>
+<path d="M680.00 211.00 L1065.00 211.00" stroke="#cbd5d8" stroke-width="1" stroke-dasharray="none"/>
+<text x="668.00" y="216.00" font-size="15" fill="#465e6d" font-weight="400" font-family="DejaVu Sans, sans-serif" text-anchor="end">100%</text>
+<text x="680.00" y="530.00" font-size="15" fill="#465e6d" font-weight="400" font-family="DejaVu Sans, sans-serif" text-anchor="middle">0%</text>
+<text x="757.00" y="530.00" font-size="15" fill="#465e6d" font-weight="400" font-family="DejaVu Sans, sans-serif" text-anchor="middle">10%</text>
+<text x="834.00" y="530.00" font-size="15" fill="#465e6d" font-weight="400" font-family="DejaVu Sans, sans-serif" text-anchor="middle">20%</text>
+<text x="911.00" y="530.00" font-size="15" fill="#465e6d" font-weight="400" font-family="DejaVu Sans, sans-serif" text-anchor="middle">30%</text>
+<text x="988.00" y="530.00" font-size="15" fill="#465e6d" font-weight="400" font-family="DejaVu Sans, sans-serif" text-anchor="middle">40%</text>
+<text x="1065.00" y="530.00" font-size="15" fill="#465e6d" font-weight="400" font-family="DejaVu Sans, sans-serif" text-anchor="middle">50%</text>
+<path d="M680.00 504.71 L687.70 504.41" stroke="#006958" stroke-width="2.5" stroke-dasharray="none"/>
+<path d="M687.70 504.41 L699.25 504.26" stroke="#006958" stroke-width="2.5" stroke-dasharray="none"/>
+<path d="M699.25 504.26 L718.50 495.59" stroke="#006958" stroke-width="2.5" stroke-dasharray="none"/>
+<path d="M718.50 495.59 L737.75 472.81" stroke="#006958" stroke-width="2.5" stroke-dasharray="none"/>
+<path d="M737.75 472.81 L757.00 436.79" stroke="#006958" stroke-width="2.5" stroke-dasharray="none"/>
+<path d="M757.00 436.79 L795.50 312.72" stroke="#006958" stroke-width="2.5" stroke-dasharray="none"/>
+<path d="M795.50 312.72 L834.00 233.79" stroke="#006958" stroke-width="2.5" stroke-dasharray="none"/>
+<path d="M834.00 233.79 L911.00 211.15" stroke="#006958" stroke-width="2.5" stroke-dasharray="none"/>
+<path d="M911.00 211.15 L1065.00 211.00" stroke="#006958" stroke-width="2.5" stroke-dasharray="none"/>
+<circle cx="680.00" cy="504.71" r="4" fill="#006958"/>
+<circle cx="687.70" cy="504.41" r="4" fill="#006958"/>
+<circle cx="699.25" cy="504.26" r="4" fill="#006958"/>
+<circle cx="718.50" cy="495.59" r="4" fill="#006958"/>
+<circle cx="737.75" cy="472.81" r="4" fill="#006958"/>
+<circle cx="757.00" cy="436.79" r="4" fill="#006958"/>
+<circle cx="795.50" cy="312.72" r="4" fill="#006958"/>
+<circle cx="834.00" cy="233.79" r="4" fill="#006958"/>
+<circle cx="911.00" cy="211.15" r="4" fill="#006958"/>
+<circle cx="1065.00" cy="211.00" r="4" fill="#006958"/>
+<path d="M718.50 501.47 L757.00 477.36" stroke="#345ea2" stroke-width="2.5" stroke-dasharray="none"/>
+<path d="M757.00 477.36 L834.00 333.30" stroke="#345ea2" stroke-width="2.5" stroke-dasharray="none"/>
+<path d="M834.00 333.30 L911.00 231.87" stroke="#345ea2" stroke-width="2.5" stroke-dasharray="none"/>
+<path d="M911.00 231.87 L1065.00 211.15" stroke="#345ea2" stroke-width="2.5" stroke-dasharray="none"/>
+<circle cx="718.50" cy="501.47" r="4" fill="#345ea2"/>
+<circle cx="757.00" cy="477.36" r="4" fill="#345ea2"/>
+<circle cx="834.00" cy="333.30" r="4" fill="#345ea2"/>
+<circle cx="911.00" cy="231.87" r="4" fill="#345ea2"/>
+<circle cx="1065.00" cy="211.15" r="4" fill="#345ea2"/>
+<path d="M718.50 501.47 L757.00 479.27" stroke="#ad4414" stroke-width="2.5" stroke-dasharray="none"/>
+<path d="M757.00 479.27 L834.00 373.58" stroke="#ad4414" stroke-width="2.5" stroke-dasharray="none"/>
+<path d="M834.00 373.58 L911.00 295.52" stroke="#ad4414" stroke-width="2.5" stroke-dasharray="none"/>
+<path d="M911.00 295.52 L1065.00 249.37" stroke="#ad4414" stroke-width="2.5" stroke-dasharray="none"/>
+<circle cx="718.50" cy="501.47" r="4" fill="#ad4414"/>
+<circle cx="757.00" cy="479.27" r="4" fill="#ad4414"/>
+<circle cx="834.00" cy="373.58" r="4" fill="#ad4414"/>
+<circle cx="911.00" cy="295.52" r="4" fill="#ad4414"/>
+<circle cx="1065.00" cy="249.37" r="4" fill="#ad4414"/>
+<text x="866.00" y="559.00" font-size="16" fill="#162f46" font-weight="700" font-family="DejaVu Sans, sans-serif" text-anchor="middle">Injected fraction of flare excess</text>
+<text x="603.00" y="593.00" font-size="15" fill="#465e6d" font-weight="400" font-family="DejaVu Sans, sans-serif" text-anchor="start">Recovery requires a significant peak within 2 min.</text>
+</svg>
