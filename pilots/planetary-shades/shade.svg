@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="532" viewBox="0 0 1040 532" role="img" aria-labelledby="title description">
+<title id="title">Maximum fraction of incident power diverted in the blackbody model</title>
+<desc id="description">TRAPPIST-1 b permits 12.45 percent diversion in the nominal fit and up to 51.66 percent under stress. Planet c permits 49.65 percent and up to 76.96 percent. Ranges span three fits to shared data.</desc>
+<rect width="1040" height="532" fill="#f8fafb"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#182e43">
+<text x="34" y="46" font-size="31" font-weight="700" text-anchor="start" fill="#182e43">How much starlight could a shade divert?</text>
+<text x="35" y="79" font-size="18" font-weight="400" text-anchor="start" fill="#182e43">TRAPPIST-1  /  14.87 μm  /  Upper limits assuming blackbody emission and no extra heat</text>
+<circle cx="44" cy="116" r="8" fill="#354c60" stroke="white" stroke-width="2"/>
+<text x="62" y="122" font-size="16" font-weight="400" text-anchor="start" fill="#182e43">Nominal phase model</text>
+<line x1="290" y1="116" x2="335" y2="116" stroke="#697e8a" stroke-width="6" stroke-dasharray="none" stroke-linecap="round"/>
+<text x="349" y="122" font-size="16" font-weight="400" text-anchor="start" fill="#182e43">Range across three models of the same data</text>
+<text x="1005" y="122" font-size="15" font-weight="700" text-anchor="end" fill="#182e43">Nominal model</text>
+<line x1="236" y1="166" x2="236" y2="440" stroke="#d1dce0" stroke-width="1.6" stroke-dasharray="none" stroke-linecap="round"/>
+<text x="236" y="156" font-size="16" font-weight="700" text-anchor="middle" fill="#576b7d">0%</text>
+<line x1="418.5" y1="166" x2="418.5" y2="440" stroke="#d1dce0" stroke-width="1.6" stroke-dasharray="none" stroke-linecap="round"/>
+<text x="418.5" y="156" font-size="16" font-weight="700" text-anchor="middle" fill="#576b7d">25%</text>
+<line x1="601.0" y1="166" x2="601.0" y2="440" stroke="#b08a72" stroke-width="1.6" stroke-dasharray="5 5" stroke-linecap="round"/>
+<text x="601.0" y="156" font-size="16" font-weight="700" text-anchor="middle" fill="#874c27">50%</text>
+<line x1="783.5" y1="166" x2="783.5" y2="440" stroke="#b08a72" stroke-width="1.6" stroke-dasharray="5 5" stroke-linecap="round"/>
+<text x="783.5" y="156" font-size="16" font-weight="700" text-anchor="middle" fill="#874c27">75%</text>
+<line x1="35" y1="301" x2="1004" y2="301" stroke="#ccd9df" stroke-width="1" stroke-dasharray="none" stroke-linecap="round"/>
+<text x="36" y="244" font-size="36" font-weight="700" text-anchor="start" fill="#09736b">b</text>
+<text x="86" y="194" font-size="16" font-weight="700" text-anchor="start" fill="#182e43">Central inputs</text>
+<line x1="326.9" y1="188" x2="432.15" y2="188" stroke="#09736b" stroke-width="6" stroke-dasharray="none" stroke-linecap="round"/>
+<circle cx="326.9" cy="188" r="8" fill="#09736b" stroke="white" stroke-width="2"/>
+<text x="1002" y="194" font-size="18" font-weight="700" text-anchor="end" fill="#09736b">12.45%</text>
+<text x="86" y="237" font-size="16" font-weight="400" text-anchor="start" fill="#182e43">One shift</text>
+<line x1="441.13" y1="231" x2="530.67" y2="231" stroke="#09736b" stroke-width="6" stroke-dasharray="none" stroke-linecap="round"/>
+<circle cx="441.13" cy="231" r="8" fill="#09736b" stroke="white" stroke-width="2"/>
+<text x="1002" y="237" font-size="18" font-weight="700" text-anchor="end" fill="#09736b">28.10%</text>
+<text x="86" y="280" font-size="16" font-weight="400" text-anchor="start" fill="#182e43">Two shifts</text>
+<line x1="537.24" y1="274" x2="613.13" y2="274" stroke="#09736b" stroke-width="6" stroke-dasharray="none" stroke-linecap="round"/>
+<circle cx="537.24" cy="274" r="8" fill="#09736b" stroke="white" stroke-width="2"/>
+<text x="1002" y="280" font-size="18" font-weight="700" text-anchor="end" fill="#09736b">41.27%</text>
+<text x="36" y="387" font-size="36" font-weight="700" text-anchor="start" fill="#5146a3">c</text>
+<text x="86" y="337" font-size="16" font-weight="700" text-anchor="start" fill="#182e43">Central inputs</text>
+<line x1="576.99" y1="331" x2="646.46" y2="331" stroke="#5146a3" stroke-width="6" stroke-dasharray="none" stroke-linecap="round"/>
+<circle cx="598.46" cy="331" r="8" fill="#5146a3" stroke="white" stroke-width="2"/>
+<text x="1002" y="337" font-size="18" font-weight="700" text-anchor="end" fill="#5146a3">49.65%</text>
+<text x="86" y="380" font-size="16" font-weight="400" text-anchor="start" fill="#182e43">One shift</text>
+<line x1="690.62" y1="374" x2="731.88" y2="374" stroke="#5146a3" stroke-width="6" stroke-dasharray="none" stroke-linecap="round"/>
+<circle cx="700.57" cy="374" r="8" fill="#5146a3" stroke="white" stroke-width="2"/>
+<text x="1002" y="380" font-size="18" font-weight="700" text-anchor="end" fill="#5146a3">63.64%</text>
+<text x="86" y="423" font-size="16" font-weight="400" text-anchor="start" fill="#182e43">Two shifts</text>
+<line x1="775.97" y1="417" x2="797.83" y2="417" stroke="#5146a3" stroke-width="6" stroke-dasharray="none" stroke-linecap="round"/>
+<circle cx="778.49" cy="417" r="8" fill="#5146a3" stroke="white" stroke-width="2"/>
+<text x="1002" y="423" font-size="18" font-weight="700" text-anchor="end" fill="#5146a3">74.31%</text>
+<line x1="35" y1="452" x2="1004" y2="452" stroke="#bdcdd7" stroke-width="1" stroke-dasharray="none" stroke-linecap="round"/>
+<text x="35" y="482" font-size="16" font-weight="400" text-anchor="start" fill="#182e43">Each shift lowers the measured brightness temperature and raises the available stellar power.</text>
+<text x="35" y="508" font-size="16" font-weight="400" text-anchor="start" fill="#182e43">The shifts test sensitivity. The ranges describe model choices and carry no confidence level.</text>
+</g></svg>
