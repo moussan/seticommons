@@ -1,0 +1,15 @@
+extra_ratio_dex,ratio_multiplier,sample,excluded,n
+0.0,1.00000000,all_usable,25,37
+0.0,1.00000000,Cr_detection_only,23,31
+0.1,1.25892541,all_usable,21,37
+0.1,1.25892541,Cr_detection_only,20,31
+0.2,1.58489319,all_usable,18,37
+0.2,1.58489319,Cr_detection_only,17,31
+0.3,1.99526231,all_usable,13,37
+0.3,1.99526231,Cr_detection_only,13,31
+0.4,2.51188643,all_usable,10,37
+0.4,2.51188643,Cr_detection_only,10,31
+0.5,3.16227766,all_usable,4,37
+0.5,3.16227766,Cr_detection_only,4,31
+0.6,3.98107171,all_usable,4,37
+0.6,3.98107171,Cr_detection_only,4,31
