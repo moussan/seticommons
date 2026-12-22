@@ -1,0 +1,87 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="545" viewBox="0 0 1080 545" role="img">
+<title>Rotation changes the upper limit on thermal output during a shadow</title>
+<rect width="1080" height="545" fill="white"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="29.00" y="39.00" font-size="26" fill="#162f48" font-weight="700" text-anchor="start">How much heat could the asteroid pair have kept radiating?</text>
+<text x="29.00" y="70.00" font-size="17" fill="#485f74" font-weight="400" text-anchor="start">Patroclus and Menoetius   /   Spitzer IRS   /   24 June 2006   /   First eclipse</text>
+<path d="M29.00 88.00 L1051.00 88.00" stroke="#d7e2e8" stroke-width="1" stroke-dasharray="none"/>
+<text x="29.00" y="126.00" font-size="19" fill="#162f48" font-weight="700" text-anchor="start">A   Fraction of pre-eclipse brightness</text>
+<text x="29.00" y="152.00" font-size="15" fill="#485f74" font-weight="400" text-anchor="start">One-sided limits with shared errors within each band</text>
+<text x="594.00" y="126.00" font-size="19" fill="#162f48" font-weight="700" text-anchor="start">B   Chance of rejecting the 98% model</text>
+<text x="594.00" y="152.00" font-size="15" fill="#485f74" font-weight="400" text-anchor="start">200,000 simulations per case with a rotation allowance</text>
+<path d="M564.00 106.00 L564.00 478.00" stroke="#d7e2e8" stroke-width="1" stroke-dasharray="none"/>
+<path d="M145.00 209.00 L145.00 419.00" stroke="#d7e2e8" stroke-width="1" stroke-dasharray="none"/>
+<text x="145.00" y="443.00" font-size="14" fill="#485f74" font-weight="400" text-anchor="middle">85%</text>
+<path d="M237.50 209.00 L237.50 419.00" stroke="#d7e2e8" stroke-width="1" stroke-dasharray="none"/>
+<text x="237.50" y="443.00" font-size="14" fill="#485f74" font-weight="400" text-anchor="middle">90%</text>
+<path d="M330.00 209.00 L330.00 419.00" stroke="#d7e2e8" stroke-width="1" stroke-dasharray="none"/>
+<text x="330.00" y="443.00" font-size="14" fill="#485f74" font-weight="400" text-anchor="middle">95%</text>
+<path d="M422.50 209.00 L422.50 419.00" stroke="#d7e2e8" stroke-width="1" stroke-dasharray="none"/>
+<text x="422.50" y="443.00" font-size="14" fill="#485f74" font-weight="400" text-anchor="middle">100%</text>
+<path d="M515.00 209.00 L515.00 419.00" stroke="#d7e2e8" stroke-width="1" stroke-dasharray="none"/>
+<text x="515.00" y="443.00" font-size="14" fill="#485f74" font-weight="400" text-anchor="middle">105%</text>
+<path d="M385.50 212.00 L385.50 256.00" stroke="#b7411a" stroke-width="2" stroke-dasharray="5 4"/>
+<path d="M385.50 284.00 L385.50 328.00" stroke="#b7411a" stroke-width="2" stroke-dasharray="5 4"/>
+<path d="M385.50 356.00 L385.50 400.00" stroke="#b7411a" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="385.50" y="194.00" font-size="15" fill="#b7411a" font-weight="700" text-anchor="middle">98% target</text>
+<text x="29.00" y="252.00" font-size="16" fill="#162f48" font-weight="700" text-anchor="start">10–13 µm</text>
+<path d="M202.34 246.00 L372.08 246.00" stroke="#00736b" stroke-width="3" stroke-dasharray="none"/>
+<path d="M372.08 246.00 L401.14 246.00" stroke="#b7411a" stroke-width="3" stroke-dasharray="none"/>
+<path d="M372.08 237.00 L372.08 255.00" stroke="#00736b" stroke-width="3" stroke-dasharray="none"/>
+<path d="M401.14 237.00 L401.14 255.00" stroke="#b7411a" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="202.34" cy="246.00" r="6" fill="#162f48"/>
+<text x="202.34" y="233.00" font-size="15" fill="#162f48" font-weight="700" text-anchor="middle">88.1%</text>
+<text x="363.08" y="270.00" font-size="14" fill="#00736b" font-weight="700" text-anchor="end">97.27%</text>
+<text x="407.14" y="270.00" font-size="14" fill="#b7411a" font-weight="700" text-anchor="start">98.85%</text>
+<text x="29.00" y="324.00" font-size="16" fill="#162f48" font-weight="700" text-anchor="start">16–19 µm</text>
+<path d="M257.94 318.00 L435.01 318.00" stroke="#00736b" stroke-width="3" stroke-dasharray="none"/>
+<path d="M435.01 318.00 L465.08 318.00" stroke="#b7411a" stroke-width="3" stroke-dasharray="none"/>
+<path d="M435.01 309.00 L435.01 327.00" stroke="#00736b" stroke-width="3" stroke-dasharray="none"/>
+<path d="M465.08 309.00 L465.08 327.00" stroke="#b7411a" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="257.94" cy="318.00" r="6" fill="#162f48"/>
+<text x="257.94" y="305.00" font-size="15" fill="#162f48" font-weight="700" text-anchor="middle">91.1%</text>
+<text x="426.01" y="342.00" font-size="14" fill="#00736b" font-weight="700" text-anchor="end">100.68%</text>
+<text x="471.08" y="342.00" font-size="14" fill="#b7411a" font-weight="700" text-anchor="start">102.30%</text>
+<text x="29.00" y="396.00" font-size="16" fill="#162f48" font-weight="700" text-anchor="start">25–31 µm</text>
+<path d="M251.60 390.00 L417.45 390.00" stroke="#00736b" stroke-width="3" stroke-dasharray="none"/>
+<path d="M417.45 390.00 L447.24 390.00" stroke="#b7411a" stroke-width="3" stroke-dasharray="none"/>
+<path d="M417.45 381.00 L417.45 399.00" stroke="#00736b" stroke-width="3" stroke-dasharray="none"/>
+<path d="M447.24 381.00 L447.24 399.00" stroke="#b7411a" stroke-width="3" stroke-dasharray="none"/>
+<circle cx="251.60" cy="390.00" r="6" fill="#162f48"/>
+<text x="251.60" y="377.00" font-size="15" fill="#162f48" font-weight="700" text-anchor="middle">90.8%</text>
+<text x="408.45" y="414.00" font-size="14" fill="#00736b" font-weight="700" text-anchor="end">99.73%</text>
+<text x="453.24" y="414.00" font-size="14" fill="#b7411a" font-weight="700" text-anchor="start">101.34%</text>
+<text x="29.00" y="476.00" font-size="15" fill="#162f48" font-weight="700" text-anchor="start">●  Mean</text>
+<text x="144.00" y="476.00" font-size="15" fill="#00736b" font-weight="700" text-anchor="start">┃ Fixed baseline</text>
+<text x="341.00" y="476.00" font-size="15" fill="#b7411a" font-weight="700" text-anchor="start">┃ Allow rotation</text>
+<text x="636.00" y="415.00" font-size="14" fill="#485f74" font-weight="400" text-anchor="end">0%</text>
+<path d="M645.00 410.00 L1048.00 410.00" stroke="#d7e2e8" stroke-width="1" stroke-dasharray="none"/>
+<text x="636.00" y="365.00" font-size="14" fill="#485f74" font-weight="400" text-anchor="end">25%</text>
+<path d="M645.00 360.00 L1048.00 360.00" stroke="#d7e2e8" stroke-width="1" stroke-dasharray="none"/>
+<text x="636.00" y="315.00" font-size="14" fill="#485f74" font-weight="400" text-anchor="end">50%</text>
+<path d="M645.00 310.00 L1048.00 310.00" stroke="#d7e2e8" stroke-width="1" stroke-dasharray="none"/>
+<text x="636.00" y="265.00" font-size="14" fill="#485f74" font-weight="400" text-anchor="end">75%</text>
+<path d="M645.00 260.00 L1048.00 260.00" stroke="#d7e2e8" stroke-width="1" stroke-dasharray="none"/>
+<text x="636.00" y="215.00" font-size="14" fill="#485f74" font-weight="400" text-anchor="end">100%</text>
+<path d="M645.00 210.00 L1048.00 210.00" stroke="#d7e2e8" stroke-width="1" stroke-dasharray="none"/>
+<text x="606.00" y="190.00" font-size="15" fill="#00736b" font-weight="700" text-anchor="start">■ Independent bands</text>
+<path d="M674.00 410.00 L674.00 405.94" stroke="#00736b" stroke-width="21" stroke-dasharray="none"/>
+<text x="687.00" y="435.00" font-size="15" fill="#485f74" font-weight="400" text-anchor="middle">2%</text>
+<path d="M754.00 410.00 L754.00 389.06" stroke="#00736b" stroke-width="21" stroke-dasharray="none"/>
+<text x="767.00" y="435.00" font-size="15" fill="#485f74" font-weight="400" text-anchor="middle">5%</text>
+<path d="M834.00 410.00 L834.00 288.53" stroke="#00736b" stroke-width="21" stroke-dasharray="none"/>
+<text x="847.00" y="435.00" font-size="15" fill="#485f74" font-weight="400" text-anchor="middle">10%</text>
+<path d="M914.00 410.00 L914.00 213.74" stroke="#00736b" stroke-width="21" stroke-dasharray="none"/>
+<text x="927.00" y="435.00" font-size="15" fill="#485f74" font-weight="400" text-anchor="middle">15%</text>
+<path d="M994.00 410.00 L994.00 210.00" stroke="#00736b" stroke-width="21" stroke-dasharray="none"/>
+<text x="1007.00" y="435.00" font-size="15" fill="#485f74" font-weight="400" text-anchor="middle">20%</text>
+<text x="821.00" y="190.00" font-size="15" fill="#162f48" font-weight="700" text-anchor="start">■ Shared across bands</text>
+<path d="M700.00 410.00 L700.00 408.61" stroke="#162f48" stroke-width="21" stroke-dasharray="none"/>
+<path d="M780.00 410.00 L780.00 402.62" stroke="#162f48" stroke-width="21" stroke-dasharray="none"/>
+<path d="M860.00 410.00 L860.00 353.13" stroke="#162f48" stroke-width="21" stroke-dasharray="none"/>
+<path d="M940.00 410.00 L940.00 257.30" stroke="#162f48" stroke-width="21" stroke-dasharray="none"/>
+<path d="M1020.00 410.00 L1020.00 213.75" stroke="#162f48" stroke-width="21" stroke-dasharray="none"/>
+<text x="844.00" y="475.00" font-size="15" fill="#162f48" font-weight="700" text-anchor="middle">True dimming in all three bands</text>
+<path d="M29.00 494.00 L1051.00 494.00" stroke="#d7e2e8" stroke-width="1" stroke-dasharray="none"/>
+<text x="29.00" y="525.00" font-size="15" fill="#485f74" font-weight="400" text-anchor="start">The shortest band’s upper limit crosses 98% when rotation is allowed. Simulations in B assume zero actual drift.</text>
+</g></svg>

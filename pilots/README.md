@@ -18,6 +18,7 @@ What would a proposed technology have to leave behind, and could ordinary astrop
 | [Can redirected sunlight account for the motion of dark comets?](photon-recoil/) | At the reference masses, two of seven bodies need more than one disk of sunlight even with ideal redirection. A flat mirror fails for a third. | [Limits](photon-recoil/limits.csv) · [Radial tests](photon-recoil/forward.csv) · [Sensitivity](photon-recoil/power.csv) |
 | [Could a reflector replay flares from AU Mic?](flare-echoes/) | The 40-minute peak failed the primary test. 9.72% of randomized scans matched or exceeded it. Recovery of a 20% copy fell from 92.25% to 44.7% with timing jitter. | [Delays](flare-echoes/scan.csv) · [Controls](flare-echoes/checks.csv) · [Recovery](flare-echoes/recovery.csv) |
 | [Would an opaque disk around LAWD 37 hide a background star?](lens-shadow/) | Four Hubble sightlines rule out a face-on 3 au disk with a 0.1 au central hole. Allowing 10 mas of position error still rules out 64.0% of isotropic orientations. | [Sightlines](lens-shadow/sightlines.csv) · [Limits](lens-shadow/limits.csv) · [Error tests](lens-shadow/noise.csv) |
+| [Could stored heat hide an asteroid eclipse?](asteroid-heat/) | At 10–13 µm the pair dimmed by 11.9%. Allowing for rotation raises the upper limit on retained brightness from 97.27% to 98.85%, leaving the 98% model unresolved. | [Spectral bands](asteroid-heat/bands.csv) · [Passive cooling](asteroid-heat/passive.csv) · [Error trials](asteroid-heat/trials.csv) |
 
 ## How to read these results
 
