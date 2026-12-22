@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="545" viewBox="0 0 1060 545" role="img" aria-labelledby="title desc">
+<title id="title">Testing for paired gamma-ray lines around 511 keV</title>
+<desc id="desc">All scores stay below the scan threshold. A simulated pair carrying ten percent of central contrast is recovered in about half the trials for independent errors and about a fifth with correlated errors.</desc>
+<rect width="1060" height="545" fill="#fcfaf6"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="32" y="44" font-size="30" font-weight="700" fill="#152e46" text-anchor="start">Two lines around 511 keV  /  Galactic bulge</text>
+<text x="33" y="79" font-size="17" font-weight="400" fill="#405971" text-anchor="start">INTEGRAL / SPI    •    49 trial speeds    •    Equal received line areas    •    2.2 keV width</text>
+<line x1="32" y1="104" x2="1028" y2="104" stroke="#d0d7dc" stroke-width="1" stroke-dasharray="none"/>
+<text x="33" y="144" font-size="21" font-weight="700" fill="#152e46" text-anchor="start">No pair cleared the threshold</text>
+<text x="33" y="173" font-size="16" font-weight="400" fill="#405971" text-anchor="start">Signed score in standard errors</text>
+<text x="570" y="144" font-size="21" font-weight="700" fill="#152e46" text-anchor="start">Would the test find a real pair?</text>
+<text x="570" y="173" font-size="16" font-weight="400" fill="#405971" text-anchor="start">Fraction of simulations passing the scan</text>
+<line x1="67" y1="420" x2="497" y2="420" stroke="#d0d7dc" stroke-width="1" stroke-dasharray="none"/>
+<text x="53" y="425" font-size="14" font-weight="400" fill="#405971" text-anchor="end">-3</text>
+<line x1="67" y1="386" x2="497" y2="386" stroke="#d0d7dc" stroke-width="1" stroke-dasharray="none"/>
+<text x="53" y="391" font-size="14" font-weight="400" fill="#405971" text-anchor="end">-2</text>
+<line x1="67" y1="352" x2="497" y2="352" stroke="#d0d7dc" stroke-width="1" stroke-dasharray="none"/>
+<text x="53" y="357" font-size="14" font-weight="400" fill="#405971" text-anchor="end">-1</text>
+<line x1="67" y1="318" x2="497" y2="318" stroke="#88969f" stroke-width="1" stroke-dasharray="none"/>
+<text x="53" y="323" font-size="14" font-weight="400" fill="#405971" text-anchor="end">0</text>
+<line x1="67" y1="284" x2="497" y2="284" stroke="#d0d7dc" stroke-width="1" stroke-dasharray="none"/>
+<text x="53" y="289" font-size="14" font-weight="400" fill="#405971" text-anchor="end">1</text>
+<line x1="67" y1="250" x2="497" y2="250" stroke="#d0d7dc" stroke-width="1" stroke-dasharray="none"/>
+<text x="53" y="255" font-size="14" font-weight="400" fill="#405971" text-anchor="end">2</text>
+<line x1="67" y1="216" x2="497" y2="216" stroke="#d0d7dc" stroke-width="1" stroke-dasharray="none"/>
+<text x="53" y="221" font-size="14" font-weight="400" fill="#405971" text-anchor="end">3</text>
+<text x="67.00000000000013" y="448" font-size="14" font-weight="400" fill="#405971" text-anchor="middle">1.8%</text>
+<text x="174.5000000000001" y="448" font-size="14" font-weight="400" fill="#405971" text-anchor="middle">2.1%</text>
+<text x="282.0000000000001" y="448" font-size="14" font-weight="400" fill="#405971" text-anchor="middle">2.4%</text>
+<text x="389.50000000000017" y="448" font-size="14" font-weight="400" fill="#405971" text-anchor="middle">2.7%</text>
+<text x="497.0" y="448" font-size="14" font-weight="400" fill="#405971" text-anchor="middle">3.0%</text>
+<line x1="67" y1="215.23002858799998" x2="497" y2="215.23002858799998" stroke="#a23f28" stroke-width="2" stroke-dasharray="5 4"/>
+<text x="72" y="204" font-size="15" font-weight="700" fill="#a23f28" text-anchor="start">1% scan threshold</text>
+<polyline points="67.00,340.62 75.96,347.36 84.92,354.50 93.88,362.03 102.83,369.88 111.79,377.89 120.75,385.87 129.71,393.57 138.67,400.70 147.63,406.97 156.58,412.13 165.54,415.94 174.50,418.24 183.46,418.94 192.42,418.03 201.38,415.59 210.33,411.78 219.29,406.79 228.25,400.90 237.21,394.36 246.17,387.44 255.13,380.40 264.08,373.42 273.04,366.68 282.00,360.25 290.96,354.19 299.92,348.48 308.88,343.08 317.83,337.90 326.79,332.85 335.75,327.83 344.71,322.75 353.67,317.55 362.62,312.17 371.58,306.64 380.54,300.98 389.50,295.27 398.46,289.63 407.42,284.22 416.38,279.20 425.33,274.76 434.29,271.10 443.25,268.37 452.21,266.71 461.17,266.24 470.13,266.99 479.08,268.95 488.04,272.03 497.00,276.08" fill="none" stroke="#065f78" stroke-width="3.3"/>
+<circle cx="138.67" cy="400.70" r="5.8" fill="#065f78" stroke="white" stroke-width="1.5"/>
+<text x="149.66666666666674" y="387.696298346" font-size="15" font-weight="700" fill="#065f78" text-anchor="start">-2.43</text>
+<circle cx="461.17" cy="266.24" r="5.8" fill="#065f78" stroke="white" stroke-width="1.5"/>
+<text x="453.16666666666674" y="253.24258625" font-size="15" font-weight="700" fill="#065f78" text-anchor="end">+1.52</text>
+<text x="280" y="480" font-size="15" font-weight="400" fill="#152e46" text-anchor="middle">Trial speed as a percentage of light speed</text>
+<line x1="535" y1="128" x2="535" y2="486" stroke="#d0d7dc" stroke-width="1" stroke-dasharray="none"/>
+<text x="608" y="426.0" font-size="14" font-weight="400" fill="#405971" text-anchor="end">0%</text>
+<line x1="622" y1="420.0" x2="1011" y2="420.0" stroke="#d0d7dc" stroke-width="1" stroke-dasharray="none"/>
+<text x="608" y="379.5" font-size="14" font-weight="400" fill="#405971" text-anchor="end">25%</text>
+<line x1="622" y1="373.5" x2="1011" y2="373.5" stroke="#d0d7dc" stroke-width="1" stroke-dasharray="none"/>
+<text x="608" y="333.0" font-size="14" font-weight="400" fill="#405971" text-anchor="end">50%</text>
+<line x1="622" y1="327.0" x2="1011" y2="327.0" stroke="#d0d7dc" stroke-width="1" stroke-dasharray="none"/>
+<text x="608" y="286.5" font-size="14" font-weight="400" fill="#405971" text-anchor="end">75%</text>
+<line x1="622" y1="280.5" x2="1011" y2="280.5" stroke="#d0d7dc" stroke-width="1" stroke-dasharray="none"/>
+<text x="608" y="240.0" font-size="14" font-weight="400" fill="#405971" text-anchor="end">100%</text>
+<line x1="622" y1="234.0" x2="1011" y2="234.0" stroke="#d0d7dc" stroke-width="1" stroke-dasharray="none"/>
+<text x="622.0" y="448" font-size="14" font-weight="400" fill="#405971" text-anchor="middle">0%</text>
+<text x="719.25" y="448" font-size="14" font-weight="400" fill="#405971" text-anchor="middle">5%</text>
+<text x="816.5" y="448" font-size="14" font-weight="400" fill="#405971" text-anchor="middle">10%</text>
+<text x="913.75" y="448" font-size="14" font-weight="400" fill="#405971" text-anchor="middle">15%</text>
+<text x="1011.0" y="448" font-size="14" font-weight="400" fill="#405971" text-anchor="middle">20%</text>
+<polyline points="622.00,418.09 719.25,403.20 816.50,329.17 913.75,250.98 1011.00,234.73" fill="none" stroke="#065f78" stroke-width="3.3"/>
+<circle cx="622.00" cy="418.09" r="5.8" fill="#065f78" stroke="white" stroke-width="1.5"/>
+<circle cx="719.25" cy="403.20" r="5.8" fill="#065f78" stroke="white" stroke-width="1.5"/>
+<circle cx="816.50" cy="329.17" r="5.8" fill="#065f78" stroke="white" stroke-width="1.5"/>
+<circle cx="913.75" cy="250.98" r="5.8" fill="#065f78" stroke="white" stroke-width="1.5"/>
+<circle cx="1011.00" cy="234.73" r="5.8" fill="#065f78" stroke="white" stroke-width="1.5"/>
+<line x1="609" y1="204" x2="633" y2="204" stroke="#065f78" stroke-width="3" stroke-dasharray="none"/>
+<text x="642" y="209" font-size="15" font-weight="700" fill="#065f78" text-anchor="start">Independent</text>
+<polyline points="622.00,418.15 719.25,411.96 816.50,378.78 913.75,311.29 1011.00,254.52" fill="none" stroke="#a23f28" stroke-width="3.3"/>
+<circle cx="622.00" cy="418.15" r="5.8" fill="#a23f28" stroke="white" stroke-width="1.5"/>
+<circle cx="719.25" cy="411.96" r="5.8" fill="#a23f28" stroke="white" stroke-width="1.5"/>
+<circle cx="816.50" cy="378.78" r="5.8" fill="#a23f28" stroke="white" stroke-width="1.5"/>
+<circle cx="913.75" cy="311.29" r="5.8" fill="#a23f28" stroke="white" stroke-width="1.5"/>
+<circle cx="1011.00" cy="254.52" r="5.8" fill="#a23f28" stroke="white" stroke-width="1.5"/>
+<line x1="792" y1="204" x2="816" y2="204" stroke="#a23f28" stroke-width="3" stroke-dasharray="none"/>
+<text x="825" y="209" font-size="15" font-weight="700" fill="#a23f28" text-anchor="start">Correlated, ρ = 0.4</text>
+<text x="815" y="480" font-size="15" font-weight="400" fill="#152e46" text-anchor="middle">Injected pair area / measured central contrast</text>
+<text x="33" y="521" font-size="15" font-weight="400" fill="#405971" text-anchor="start">The recovery test fixes the true speed at 2% of light speed and recalibrates the threshold for each noise model.</text>
+</g></svg>
