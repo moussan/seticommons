@@ -1,0 +1,5 @@
+# Retrospective plan
+
+I inspected Horiuchi et al. (Figure 1, tables and pixel layout) before this note. No window fractions yet. Use only three daily 2018 Canberra–ATCA spectra of 2003 SD220. Leave hourly profiles, other apparitions and other targets out.
+
+A compact engineered reflector could redirect radar into the same circular sense (SC) and occupy a very narrow Doppler interval. Test a device contributing at least half of all SC power on a track with at least 90% of its contribution in three consecutive 1/60 Hz channels. The window must lie in the separated central traces (target half widths 15, 8, 8 bins for the three days). Thus some window needs at least 45% of the SC total. Bound the share using only the core in the denominator, nonnegative additive powers, linear interpolation across the plotted bins and bounded digitization and measurement errors. Use a five-pixel tolerance and four noise units. Stress registration, line width, calibration, speckle and extraction. Simulate false exclusions and sensitivity. This can reject a specified mechanism. It cannot identify a device or reject weak, wandering or edge signals.
