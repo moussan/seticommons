@@ -1,0 +1,4 @@
+model,mean_GW,fixed_cap_GW,fixed_failures,fraction_cap,fraction_failures,equal_mean_fraction,equal_mean_failures,required_supply_scale,required_density_scale,required_delivery_at_20pct,median_sector_cap_GW,peak_sector_cap_GW,peak_sector_buffer_GWh
+2010,730.9163,475.2224,36,0.7504716,0,0.6840728,0,1.043735,1.089384,1.372407,526.3245,487.78,13.19755
+2013_VIP4,1100.204,846.1889,0,0.8163918,0,0.4544611,0,0.6307319,0.3978227,0.2954072,888.4771,849.9327,0
+2013_at_2010_mean,730.9163,531.5133,0,0.7236256,0,0.6840728,0,0.9494026,0.9013652,0.743428,572.545,534.0005,0

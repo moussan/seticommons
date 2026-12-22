@@ -26,6 +26,7 @@ What would a proposed technology have to leave behind, and could ordinary astrop
 | [Could planetary orbits tell stored starlight from exported power?](solar-balance/) | Two wind corrections shift the inferred export by 37.0 percentage points. At a diversion of 15% of observed sunlight, all storage and export splits survive when wind uncertainties are included. | [Wind](solar-balance/wind.csv) · [Scenarios](solar-balance/cases.csv) · [Simulations](solar-balance/trials.csv) |
 | [Could tilted panels hide in Saturn’s F ring?](ring-opacity/) | Across 36 Cassini crossings, the panel area limit is 0.277 m² per m² of ring plane. Doubling the transmission error allowance from two to four percentage points lets 0.30 fit. | [Limits](ring-opacity/limits.csv) · [Checks](ring-opacity/checks.csv) · [Simulations](ring-opacity/trials.csv) |
 | [Could a pulsar brake its own orbit?](orbital-power/) | The Double Pulsar allows a forward beam of up to 0.206% of spin-down power at the nominal one-sided 95% limit. A 0.5% beam fits if turned 70° away from the velocity. | [Power](orbital-power/budget.csv) · [Steering](orbital-power/orbits.csv) · [Simulations](orbital-power/trials.csv) |
+| [Could a collector at Io draw a steady 500 GW?](io-power/) | Across 1,050 southern auroral samples, the fixed draw exceeds one model’s budget 36 times and another’s zero times. A 70% draw fits both under optimistic energy conversion. | [Models](io-power/models.csv) · [Storage](io-power/dispatch.csv) · [Simulations](io-power/trials.csv) |
 
 ## How to read these results
 

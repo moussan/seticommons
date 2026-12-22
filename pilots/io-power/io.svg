@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="675" viewBox="0 0 1120 675">
+<title>Constant loads and variable draws from Io’s southern Alfvén wing</title>
+<desc>The earlier model limits constant draw to 475 GW. Its weakest sampled margins are negative in three sectors. A proportional 70% draw fits in all twelve sectors.</desc>
+<rect width="1120" height="675" fill="#fafcfc"/>
+<text x="35" y="47" font-family="DejaVu Sans, sans-serif" font-size="31" fill="#132d43" font-weight="700" text-anchor="start">Could a collector at Io draw a steady 500 GW?</text>
+<text x="35" y="85" font-family="DejaVu Sans, sans-serif" font-size="20" fill="#435f70" font-weight="400" text-anchor="start">Largest constant withdrawal consistent with all 1,050 southern spot estimates</text>
+<text x="35" y="145" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#132d43" font-weight="400" text-anchor="start">2010 model</text>
+<path d="M335 139 L686.664576 139" stroke="#a93b1a" stroke-width="17"/>
+<text x="719" y="145" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#a93b1a" font-weight="700" text-anchor="start">475 GW</text>
+<text x="35" y="193" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#132d43" font-weight="400" text-anchor="start">2013 VIP4 model</text>
+<path d="M335 187 L961.179786 187" stroke="#006d68" stroke-width="17"/>
+<text x="974.179786" y="193" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#006d68" font-weight="700" text-anchor="start">846 GW</text>
+<text x="35" y="241" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#132d43" font-weight="400" text-anchor="start">2013 shape at the 2010 mean</text>
+<path d="M335 235 L728.3198419999999 235" stroke="#006d68" stroke-width="17"/>
+<text x="741.3198419999999" y="241" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#006d68" font-weight="700" text-anchor="start">532 GW</text>
+<path d="M705 117 L705 257" stroke="#132d43" stroke-width="2"/>
+<text x="705" y="278" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#132d43" font-weight="700" text-anchor="middle">500 GW</text>
+<path d="M35 298 L1085 298" stroke="#d7e2e6" stroke-width="1"/>
+<text x="35" y="335" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#132d43" font-weight="700" text-anchor="start">Smallest power margin in each 30° sector</text>
+<text x="35" y="366" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#435f70" font-weight="400" text-anchor="start">2010 model   /   After reserving energy for the southern main spot</text>
+<path d="M707 358 L728 358" stroke="#a93b1a" stroke-width="10"/>
+<text x="738" y="364" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#a93b1a" font-weight="700" text-anchor="start">Fixed 500 GW</text>
+<path d="M897 358 L918 358" stroke="#006d68" stroke-width="10"/>
+<text x="928" y="364" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#006d68" font-weight="700" text-anchor="start">70% of supply</text>
+<path d="M102 594.5 L1080 594.5" stroke="#d7e2e6" stroke-width="1"/>
+<text x="90" y="599.5" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#435f70" font-weight="400" text-anchor="end">-50</text>
+<path d="M102 562.0 L1080 562.0" stroke="#132d43" stroke-width="1"/>
+<text x="90" y="567.0" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#435f70" font-weight="400" text-anchor="end">0</text>
+<path d="M102 529.5 L1080 529.5" stroke="#d7e2e6" stroke-width="1"/>
+<text x="90" y="534.5" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#435f70" font-weight="400" text-anchor="end">50</text>
+<path d="M102 497.0 L1080 497.0" stroke="#d7e2e6" stroke-width="1"/>
+<text x="90" y="502.0" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#435f70" font-weight="400" text-anchor="end">100</text>
+<path d="M102 464.5 L1080 464.5" stroke="#d7e2e6" stroke-width="1"/>
+<text x="90" y="469.5" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#435f70" font-weight="400" text-anchor="end">150</text>
+<path d="M102 432.0 L1080 432.0" stroke="#d7e2e6" stroke-width="1"/>
+<text x="90" y="437.0" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#435f70" font-weight="400" text-anchor="end">200</text>
+<path d="M102 399.5 L1080 399.5" stroke="#d7e2e6" stroke-width="1"/>
+<text x="90" y="404.5" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#435f70" font-weight="400" text-anchor="end">250</text>
+<text x="18" y="406" font-family="DejaVu Sans, sans-serif" font-size="15" fill="#435f70" font-weight="700" text-anchor="start">GW</text>
+<path d="M132 562 L132 578.105414" stroke="#a93b1a" stroke-width="17"/>
+<path d="M154 562 L154 510.8781955" stroke="#006d68" stroke-width="17"/>
+<text x="143" y="624" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#132d43" font-weight="400" text-anchor="middle">0°</text>
+<path d="M213 562 L213 570.8839855" stroke="#a93b1a" stroke-width="17"/>
+<path d="M235 562 L235 499.908646" stroke="#006d68" stroke-width="17"/>
+<text x="224" y="624" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#132d43" font-weight="400" text-anchor="middle">30°</text>
+<path d="M294 562 L294 504.6881935" stroke="#a93b1a" stroke-width="17"/>
+<path d="M316 562 L316 501.5560385" stroke="#006d68" stroke-width="17"/>
+<text x="305" y="624" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#132d43" font-weight="400" text-anchor="middle">60°</text>
+<path d="M375 562 L375 414.5553" stroke="#a93b1a" stroke-width="17"/>
+<path d="M397 562 L397 530.107659" stroke="#006d68" stroke-width="17"/>
+<text x="386" y="624" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#132d43" font-weight="400" text-anchor="middle">90°</text>
+<path d="M456 562 L456 488.71341" stroke="#a93b1a" stroke-width="17"/>
+<path d="M478 562 L478 523.4134195" stroke="#006d68" stroke-width="17"/>
+<text x="467" y="624" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#132d43" font-weight="400" text-anchor="middle">120°</text>
+<path d="M537 562 L537 561.67630312" stroke="#a93b1a" stroke-width="17"/>
+<path d="M559 562 L559 518.9029525" stroke="#006d68" stroke-width="17"/>
+<text x="548" y="624" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#132d43" font-weight="400" text-anchor="middle">150°</text>
+<path d="M618 562 L618 572.831093" stroke="#a93b1a" stroke-width="17"/>
+<path d="M640 562 L640 519.9925475" stroke="#006d68" stroke-width="17"/>
+<text x="629" y="624" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#132d43" font-weight="400" text-anchor="middle">180°</text>
+<path d="M699 562 L699 512.948075" stroke="#a93b1a" stroke-width="17"/>
+<path d="M721 562 L721 502.6967105" stroke="#006d68" stroke-width="17"/>
+<text x="710" y="624" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#132d43" font-weight="400" text-anchor="middle">210°</text>
+<path d="M780 562 L780 459.44313" stroke="#a93b1a" stroke-width="17"/>
+<path d="M802 562 L802 489.556915" stroke="#006d68" stroke-width="17"/>
+<text x="791" y="624" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#132d43" font-weight="400" text-anchor="middle">240°</text>
+<path d="M861 562 L861 411.30386999999996" stroke="#a93b1a" stroke-width="17"/>
+<path d="M883 562 L883 473.55001500000003" stroke="#006d68" stroke-width="17"/>
+<text x="872" y="624" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#132d43" font-weight="400" text-anchor="middle">270°</text>
+<path d="M942 562 L942 466.80373" stroke="#a93b1a" stroke-width="17"/>
+<path d="M964 562 L964 474.358875" stroke="#006d68" stroke-width="17"/>
+<text x="953" y="624" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#132d43" font-weight="400" text-anchor="middle">300°</text>
+<path d="M1023 562 L1023 509.670775" stroke="#a93b1a" stroke-width="17"/>
+<path d="M1045 562 L1045 478.98434" stroke="#006d68" stroke-width="17"/>
+<text x="1034" y="624" font-family="DejaVu Sans, sans-serif" font-size="16" fill="#132d43" font-weight="400" text-anchor="middle">330°</text>
+<text x="590" y="655" font-family="DejaVu Sans, sans-serif" font-size="17" fill="#435f70" font-weight="400" text-anchor="middle">Io System III longitude at sector start   /   Negative values indicate a shortfall</text>
+</svg>
