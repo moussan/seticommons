@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1020 514" width="1020" height="514" role="img">
+<title>Proxima under sustained differential acceleration</title>
+<desc>Confinement depends on thrust direction. At the target, just over a tenth of escaping simulated snapshots exceed projected escape speed.</desc>
+<rect width="1020" height="514" fill="white"/>
+<g font-family="DejaVu Sans, sans-serif">
+<text x="30" y="42" font-size="26" fill="#152e46" text-anchor="start" font-weight="700">Would Proxima stay with an accelerating Alpha Centauri?</text>
+<text x="30" y="72" font-size="16" fill="#455d72" text-anchor="start" font-weight="400">Two fits to one system   /   Constant thrust on the inner pair   /   No thrust on Proxima</text>
+<path d="M30 93 L990 93" stroke="#d6dfe7" stroke-width="1" stroke-dasharray="none"/>
+<text x="30" y="128" font-size="18" fill="#152e46" text-anchor="start" font-weight="700">Directions that keep Proxima confined</text>
+<text x="601" y="128" font-size="18" fill="#152e46" text-anchor="start" font-weight="700">Escaping snapshots flagged</text>
+<text x="601" y="155" font-size="15" fill="#455d72" text-anchor="start" font-weight="400">At the marked acceleration, over 1 million years</text>
+<path d="M574 113 L574 433" stroke="#d6dfe7" stroke-width="1" stroke-dasharray="none"/>
+<path d="M85 393 L540 393" stroke="#d6dfe7" stroke-width="1" stroke-dasharray="none"/>
+<text x="73" y="398" font-size="14" fill="#455d72" text-anchor="end" font-weight="400">0%</text>
+<path d="M85 343.0 L540 343.0" stroke="#d6dfe7" stroke-width="1" stroke-dasharray="none"/>
+<text x="73" y="348.0" font-size="14" fill="#455d72" text-anchor="end" font-weight="400">25%</text>
+<path d="M85 293.0 L540 293.0" stroke="#455d72" stroke-width="1" stroke-dasharray="4 4"/>
+<text x="73" y="298.0" font-size="14" fill="#455d72" text-anchor="end" font-weight="400">50%</text>
+<path d="M85 243.0 L540 243.0" stroke="#d6dfe7" stroke-width="1" stroke-dasharray="none"/>
+<text x="73" y="248.0" font-size="14" fill="#455d72" text-anchor="end" font-weight="400">75%</text>
+<path d="M85 193 L540 193" stroke="#d6dfe7" stroke-width="1" stroke-dasharray="none"/>
+<text x="73" y="198" font-size="14" fill="#455d72" text-anchor="end" font-weight="400">100%</text>
+<text x="85" y="416" font-size="14" fill="#455d72" text-anchor="middle" font-weight="400">0</text>
+<text x="150" y="416" font-size="14" fill="#455d72" text-anchor="middle" font-weight="400">1</text>
+<text x="215" y="416" font-size="14" fill="#455d72" text-anchor="middle" font-weight="400">2</text>
+<text x="280" y="416" font-size="14" fill="#455d72" text-anchor="middle" font-weight="400">3</text>
+<text x="345" y="416" font-size="14" fill="#455d72" text-anchor="middle" font-weight="400">4</text>
+<text x="410" y="416" font-size="14" fill="#455d72" text-anchor="middle" font-weight="400">5</text>
+<text x="475" y="416" font-size="14" fill="#455d72" text-anchor="middle" font-weight="400">6</text>
+<text x="540" y="416" font-size="14" fill="#455d72" text-anchor="middle" font-weight="400">7</text>
+<path d="M280 181 L280 393" stroke="#455d72" stroke-width="1.5" stroke-dasharray="5 4"/>
+<text x="280" y="174" font-size="14" fill="#455d72" text-anchor="middle" font-weight="400">Test</text>
+<text x="311" y="445" font-size="16" fill="#152e46" text-anchor="middle" font-weight="400">Differential acceleration  (10⁻¹¹ m/s²)</text>
+<polyline fill="none" stroke="#006e73" stroke-width="3.5" stroke-dasharray="none" points="85.00,193.00 85.06,193.00 85.65,193.00 91.50,193.00 98.00,193.00 104.50,193.00 111.00,193.00 117.50,193.00 124.00,193.00 130.50,193.00 137.00,193.00 143.50,193.00 150.00,193.00 156.50,193.00 163.00,193.00 169.50,193.00 176.00,193.00 182.50,193.00 189.00,193.00 195.50,193.00 202.00,193.00 208.50,193.00 215.00,207.03 221.50,219.97 228.00,231.81 234.50,242.74 241.00,252.79 247.50,262.17 254.00,270.88 260.50,278.99 267.00,286.58 273.50,293.68 280.00,300.39 286.50,306.73 293.00,312.69 299.50,318.33 306.00,323.70 312.50,328.76 319.00,333.59 325.50,338.20 332.00,342.57 338.50,346.75 345.00,350.75 351.50,354.56 358.00,358.23 364.50,361.72 371.00,365.02 377.50,368.20 384.00,371.22 390.50,374.08 397.00,376.79 403.50,379.33 410.00,381.73 416.50,383.97 423.00,386.02 429.50,387.88 436.00,389.56 442.50,390.99 449.00,392.13 455.50,392.90 462.00,393.00 468.50,393.00 475.00,393.00 481.50,393.00 488.00,393.00 494.50,393.00 501.00,393.00 507.50,393.00 514.00,393.00 520.50,393.00 527.00,393.00 533.50,393.00 540.00,393.00"/>
+<circle cx="280" cy="300.39" r="5" stroke="white" fill="#006e73"/>
+<path d="M85 151 L113 151" stroke="#006e73" stroke-width="3.5" stroke-dasharray="none"/>
+<text x="121" y="156" font-size="15" fill="#006e73" text-anchor="start" font-weight="700">2017 vector</text>
+<text x="601" y="203" font-size="16" fill="#152e46" text-anchor="start" font-weight="700">Full space velocity</text>
+<text x="601" y="235" font-size="15" fill="#006e73" text-anchor="start" font-weight="700">K17</text>
+<rect x="650" y="218" width="235.49" height="20" fill="#006e73"/>
+<text x="896.48850578" y="234" font-size="15" fill="#006e73" text-anchor="start" font-weight="700">21.4%</text>
+<text x="601" y="324" font-size="16" fill="#152e46" text-anchor="start" font-weight="700">Sky projection only</text>
+<text x="601" y="356" font-size="15" fill="#006e73" text-anchor="start" font-weight="700">K17</text>
+<rect x="650" y="339" width="124.45" height="20" fill="#006e73"/>
+<text x="785.45281068" y="355" font-size="15" fill="#006e73" text-anchor="start" font-weight="700">11.3%</text>
+<polyline fill="none" stroke="#a94412" stroke-width="3.5" stroke-dasharray="7 3" points="85.00,193.00 85.06,193.00 85.65,193.00 91.50,193.00 98.00,193.00 104.50,193.00 111.00,193.00 117.50,193.00 124.00,193.00 130.50,193.00 137.00,193.00 143.50,193.00 150.00,193.00 156.50,193.00 163.00,193.00 169.50,193.00 176.00,193.00 182.50,193.00 189.00,193.00 195.50,193.00 202.00,193.00 208.50,193.00 215.00,193.00 221.50,199.46 228.00,212.12 234.50,223.72 241.00,234.46 247.50,244.38 254.00,253.61 260.50,262.22 267.00,270.26 273.50,277.79 280.00,284.87 286.50,291.54 293.00,297.83 299.50,303.78 306.00,309.41 312.50,314.77 319.00,319.84 325.50,324.66 332.00,329.28 338.50,333.69 345.00,337.88 351.50,341.89 358.00,345.73 364.50,349.41 371.00,352.95 377.50,356.33 384.00,359.57 390.50,362.69 397.00,365.67 403.50,368.51 410.00,371.22 416.50,373.86 423.00,376.30 429.50,378.64 436.00,380.86 442.50,382.94 449.00,384.87 455.50,386.66 462.00,388.29 468.50,389.77 475.00,391.04 481.50,392.08 488.00,392.82 494.50,393.00 501.00,393.00 507.50,393.00 514.00,393.00 520.50,393.00 527.00,393.00 533.50,393.00 540.00,393.00"/>
+<circle cx="280" cy="284.87" r="5" stroke="white" fill="#a94412"/>
+<path d="M355 151 L383 151" stroke="#a94412" stroke-width="3.5" stroke-dasharray="7 3"/>
+<text x="391" y="156" font-size="15" fill="#a94412" text-anchor="start" font-weight="700">2021 orbit</text>
+<text x="601" y="272" font-size="15" fill="#a94412" text-anchor="start" font-weight="700">A21</text>
+<rect x="650" y="255" width="227.46" height="20" fill="#a94412"/>
+<text x="888.46153848" y="271" font-size="15" fill="#a94412" text-anchor="start" font-weight="700">20.7%</text>
+<text x="601" y="393" font-size="15" fill="#a94412" text-anchor="start" font-weight="700">A21</text>
+<rect x="650" y="376" width="118.97" height="20" fill="#a94412"/>
+<text x="779.97385819" y="392" font-size="15" fill="#a94412" text-anchor="start" font-weight="700">10.8%</text>
+<text x="601" y="434" font-size="14" fill="#455d72" text-anchor="start" font-weight="400">Each bar uses the same 0–25% scale.</text>
+<path d="M30 462 L990 462" stroke="#d6dfe7" stroke-width="1" stroke-dasharray="none"/>
+<text x="30" y="490" font-size="14" fill="#455d72" text-anchor="start" font-weight="400">K17   Kervella et al. (2017)      A21   Akeson et al. (2021)      •      Model predictions from published measurements</text>
+</g></svg>

@@ -1,0 +1,5 @@
+gravity_from,normalized_velocity_from,confined_at_target
+K17,K17,0.4630737305
+K17,A21,0.4489345551
+A21,K17,0.5564079285
+A21,A21,0.5406322479
