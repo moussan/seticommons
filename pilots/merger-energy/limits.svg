@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 464" width="1000" height="464" role="img" aria-labelledby="title desc">
+<title id="title">How much spin energy could GW150914 have lost?</title>
+<desc id="desc">The late model admits 69.9 percent depletion and the peak model 88.2 percent. Only the expanded peak region crosses 90 percent.</desc>
+<rect width="1000" height="464" fill="#faf9f4"/>
+<text x="37" y="39" text-anchor="start" fill="#152d41" font-family="DejaVu Sans, sans-serif" font-size="27" font-weight="700">GW150914   /   Two ways to measure the loss</text>
+<text x="37" y="71" text-anchor="start" fill="#43596a" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="400">Each point maximizes one fraction over the published mass and spin regions.</text>
+<text x="344" y="127" text-anchor="middle" fill="#152d41" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700">Rotational reservoir depleted</text>
+<path d="M177.000,155 L177.000,328" stroke="#d6dbdc" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="177.0" y="352" text-anchor="middle" fill="#43596a" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400">50%</text>
+<path d="M244.000,155 L244.000,328" stroke="#d6dbdc" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="244.0" y="352" text-anchor="middle" fill="#43596a" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400">60%</text>
+<path d="M311.000,155 L311.000,328" stroke="#d6dbdc" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="311.0" y="352" text-anchor="middle" fill="#43596a" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400">70%</text>
+<path d="M378.000,155 L378.000,328" stroke="#d6dbdc" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="378.0" y="352" text-anchor="middle" fill="#43596a" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400">80%</text>
+<path d="M445.000,155 L445.000,328" stroke="#a43327" stroke-width="1.5" stroke-dasharray="5 5"/>
+<text x="445.0" y="352" text-anchor="middle" fill="#a43327" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700">90%</text>
+<path d="M512.000,155 L512.000,328" stroke="#d6dbdc" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="512.0" y="352" text-anchor="middle" fill="#43596a" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400">100%</text>
+<text x="37" y="206" text-anchor="start" fill="#08685f" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="700">Late</text>
+<text x="37" y="228" text-anchor="start" fill="#43596a" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400">+3 ms</text>
+<path d="M276.874,209 L342.275,209" stroke="#08685f" stroke-width="4" stroke-dasharray="none"/>
+<path d="M276.874,202 L276.874,216" stroke="#08685f" stroke-width="2" stroke-dasharray="none"/>
+<path d="M342.275,202 L342.275,216" stroke="#08685f" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="310.624" cy="209" r="8" fill="#08685f" stroke="#faf9f4" stroke-width="2"/>
+<rect x="274.624" y="174" width="72" height="22" fill="#faf9f4"/>
+<text x="310.62" y="191" text-anchor="middle" fill="#08685f" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700">69.9%</text>
+<text x="37" y="300" text-anchor="start" fill="#4058a0" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="700">Peak</text>
+<text x="37" y="322" text-anchor="start" fill="#43596a" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400">+ overtone</text>
+<path d="M404.141,303 L458.162,303" stroke="#4058a0" stroke-width="4" stroke-dasharray="none"/>
+<path d="M404.141,296 L404.141,310" stroke="#4058a0" stroke-width="2" stroke-dasharray="none"/>
+<path d="M458.162,296 L458.162,310" stroke="#4058a0" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="433.217" cy="303" r="8" fill="#4058a0" stroke="#faf9f4" stroke-width="2"/>
+<rect x="397.217" y="268" width="72" height="22" fill="#faf9f4"/>
+<text x="433.22" y="285" text-anchor="middle" fill="#4058a0" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700">88.2%</text>
+<text x="769" y="127" text-anchor="middle" fill="#152d41" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700">Total mass-energy exported</text>
+<path d="M602.000,155 L602.000,328" stroke="#d6dbdc" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="602.0" y="352" text-anchor="middle" fill="#43596a" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400">3%</text>
+<path d="M669.000,155 L669.000,328" stroke="#d6dbdc" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="669.0" y="352" text-anchor="middle" fill="#43596a" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400">3.5%</text>
+<path d="M736.000,155 L736.000,328" stroke="#d6dbdc" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="736.0" y="352" text-anchor="middle" fill="#43596a" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400">4%</text>
+<path d="M803.000,155 L803.000,328" stroke="#d6dbdc" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="803.0" y="352" text-anchor="middle" fill="#43596a" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400">4.5%</text>
+<path d="M870.000,155 L870.000,328" stroke="#a43327" stroke-width="1.5" stroke-dasharray="5 5"/>
+<text x="870.0" y="352" text-anchor="middle" fill="#a43327" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700">5%</text>
+<path d="M937.000,155 L937.000,328" stroke="#d6dbdc" stroke-width="1.5" stroke-dasharray="none"/>
+<text x="937.0" y="352" text-anchor="middle" fill="#43596a" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400">5.5%</text>
+<path d="M722.538,209 L815.405,209" stroke="#08685f" stroke-width="4" stroke-dasharray="none"/>
+<path d="M722.538,202 L722.538,216" stroke="#08685f" stroke-width="2" stroke-dasharray="none"/>
+<path d="M815.405,202 L815.405,216" stroke="#08685f" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="769.024" cy="209" r="8" fill="#08685f" stroke="#faf9f4" stroke-width="2"/>
+<rect x="733.024" y="174" width="72" height="22" fill="#faf9f4"/>
+<text x="769.02" y="191" text-anchor="middle" fill="#08685f" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700">4.25%</text>
+<path d="M828.705,303 L907.347,303" stroke="#4058a0" stroke-width="4" stroke-dasharray="none"/>
+<path d="M828.705,296 L828.705,310" stroke="#4058a0" stroke-width="2" stroke-dasharray="none"/>
+<path d="M907.347,296 L907.347,310" stroke="#4058a0" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="867.941" cy="303" r="8" fill="#4058a0" stroke="#faf9f4" stroke-width="2"/>
+<rect x="831.941" y="268" width="72" height="22" fill="#faf9f4"/>
+<text x="867.94" y="285" text-anchor="middle" fill="#4058a0" font-family="DejaVu Sans, sans-serif" font-size="18" font-weight="700">4.98%</text>
+<path d="M37.000,375 L956.000,375" stroke="#c8d0d1" stroke-width="1" stroke-dasharray="none"/>
+<text x="37" y="406" text-anchor="start" fill="#43596a" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400">Bars show the effect of shrinking or expanding both contours by 10%. They are sensitivity tests.</text>
+<text x="37" y="435" text-anchor="start" fill="#43596a" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400">Dashed guides mark 90% depletion and 5% export. The two maxima can occur at different spins.</text>
+</svg>
