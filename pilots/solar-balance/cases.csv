@@ -1,0 +1,17 @@
+wind,scenario,H_required,min_D,max_D,heat_pass,orbit_pass,both_pass
+OMNI_fixed,reference,1,8.177812201,9.261787984,1,1,1
+OMNI_fixed,stored15,1.15,8.202096253,9.286368403,1,1,1
+OMNI_fixed,export15,1.15,9.209946253,10.3065184,1,1,1
+OMNI_fixed,export25,1.25,9.898035622,11.00300535,0,1,0
+Ulysses_fixed,reference,1,10.68089368,11.76486946,1,1,1
+Ulysses_fixed,stored15,1.15,10.70517773,11.78944988,1,1,1
+Ulysses_fixed,export15,1.15,11.71302773,12.80959988,1,0,0
+Ulysses_fixed,export25,1.25,12.4011171,13.50608683,0,0,0
+OMNI_stress,reference,1,7.488736645,9.95086354,1,1,1
+OMNI_stress,stored15,1.15,7.513020697,9.97544396,1,1,1
+OMNI_stress,export15,1.15,8.520870697,10.99559396,1,1,1
+OMNI_stress,export25,1.25,9.208960065,11.69208091,0,1,0
+Ulysses_range,reference,1,8.88089368,13.56486946,1,1,1
+Ulysses_range,stored15,1.15,8.905177732,13.58944988,1,1,1
+Ulysses_range,export15,1.15,9.913027732,14.60959988,1,1,1
+Ulysses_range,export25,1.25,10.6011171,15.30608683,0,1,0
