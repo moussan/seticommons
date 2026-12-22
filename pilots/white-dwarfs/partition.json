@@ -1,0 +1,10 @@
+{
+  "total_rows": 3475,
+  "unusable_id_rows": 503,
+  "pilot_rows": 1919,
+  "pilot_ids": 892,
+  "reserved_rows": 1053,
+  "reserved_ids": 477,
+  "source": "https://raw.githubusercontent.com/jamietwilliams/PEWDD/023dba3176ac367c6cf2b5968847a80d79e3c594/PEWDD.csv",
+  "sha256": "ed65260aa5b130198468ae8e482794868119f7f0e754cd53fbb5dd7d8baf83d3"
+}

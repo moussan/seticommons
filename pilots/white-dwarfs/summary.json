@@ -1,0 +1,129 @@
+{
+  "reference": {
+    "Cr": 0.26124880363948294,
+    "Ni": 0.10286160449551905
+  },
+  "rows_then_ids": {
+    "pilot": [
+      1919,
+      892
+    ],
+    "cool": [
+      1820,
+      830
+    ],
+    "iron": [
+      189,
+      162
+    ],
+    "eligible": [
+      48,
+      37
+    ]
+  },
+  "all": {
+    "objects": 37,
+    "u0": [
+      33,
+      37
+    ],
+    "u2": [
+      25,
+      37
+    ],
+    "u_stress": [
+      13,
+      37
+    ],
+    "u_steady": [
+      12,
+      21
+    ],
+    "u_recent": [
+      12,
+      21
+    ]
+  },
+  "by_chromium": {
+    "detection": {
+      "objects": 31,
+      "u0": [
+        31,
+        31
+      ],
+      "u2": [
+        23,
+        31
+      ],
+      "u_stress": [
+        13,
+        31
+      ],
+      "u_steady": [
+        11,
+        19
+      ],
+      "u_recent": [
+        11,
+        19
+      ]
+    },
+    "limit": {
+      "objects": 6,
+      "u0": [
+        2,
+        6
+      ],
+      "u2": [
+        2,
+        6
+      ],
+      "u_stress": [
+        0,
+        6
+      ],
+      "u_steady": [
+        1,
+        2
+      ],
+      "u_recent": [
+        1,
+        2
+      ]
+    }
+  },
+  "no_limits": {
+    "objects": 24,
+    "u0": [
+      24,
+      24
+    ],
+    "u2": [
+      20,
+      24
+    ],
+    "u_stress": [
+      11,
+      24
+    ],
+    "u_steady": [
+      11,
+      15
+    ],
+    "u_recent": [
+      11,
+      15
+    ]
+  },
+  "ni_types": {
+    "missing": 10,
+    "detection": 17,
+    "limit": 10
+  },
+  "coverage": {
+    "both_detected": 15,
+    "metal_window": 0,
+    "full_panel": 6,
+    "lead": 0
+  }
+}

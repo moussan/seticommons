@@ -1,0 +1,67 @@
+{
+  "all_eligible_rows_exclude": 24,
+  "any_eligible_row_excludes": 26,
+  "changes": [
+    "LHS 2534",
+    "Ton 345"
+  ],
+  "multiple_choices": 9,
+  "median_u2": 0.3333847190198005,
+  "minimum_carrier_ceiling": 303.24922782827997,
+  "largest_joint_Cr_Fe": 0.025118864315095822,
+  "largest_detected_Cr_Fe": 0.06025595860743593,
+  "cr_alone_excluded": 25,
+  "history": {
+    "age_0_scale_1": {
+      "excluded": 13,
+      "finite_test": 21
+    },
+    "age_1_scale_1": {
+      "excluded": 12,
+      "finite_test": 21
+    },
+    "age_3_scale_1": {
+      "excluded": 12,
+      "finite_test": 21
+    },
+    "age_None_scale_1": {
+      "excluded": 6,
+      "finite_test": 16
+    },
+    "age_0_scale_0.8": {
+      "excluded": 13,
+      "finite_test": 21
+    },
+    "age_1_scale_0.8": {
+      "excluded": 11,
+      "finite_test": 21
+    },
+    "age_3_scale_0.8": {
+      "excluded": 6,
+      "finite_test": 21
+    },
+    "age_None_scale_0.8": {
+      "excluded": 0,
+      "finite_test": 1
+    }
+  },
+  "control": {
+    "chromite_fe": 9.666205734660869,
+    "metal_ni_fraction": 0.11059837357147231,
+    "oxygen_mass": 11.077061548846935,
+    "sulfur_mass": 22.197049394089174,
+    "CI_by_number": {
+      "O": 8.660289578909492,
+      "S": 0.5037358162904013,
+      "Ni": 0.05554526642758029,
+      "Cr": 0.01538465176988066
+    },
+    "threshold_fe_fraction": {
+      "0": 0.9458874342107157,
+      "0.05": 0.9652033157663867,
+      "0.1": 0.9777761964890451,
+      "0.15": 0.9858686544213111,
+      "0.2": 0.99103974716024
+    }
+  }
+}
