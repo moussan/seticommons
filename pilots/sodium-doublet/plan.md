@@ -1,0 +1,7 @@
+# Selective sodium fill during transit
+
+Retrospective local plan after reading the ten pairs of depths and their errors in Table 6 of Langeveld et al. (2022), before running tests. The control is neutral sodium D1. A planet-tracking emitter adds flux in D2 only. Assume a profile identical to the natural absorption after convolution and a passive D2 to D1 depth ratio between 1 and 2. A deeper D1 than D2 is a possible trigger. Compare the fitted depths directly. Treat narrow emission separately by numerical fitting.
+
+Use all ten weight-combined rows as primary and require the same direction and threshold in the unweighted reduction for a stable result. Do not pool the reductions. Allow any correlation between the two depth errors and a half-last-digit rounding interval for every depth and standard error. Use Gaussian contrast tests and a family budget 0.05 across ten planets and two directions. Invert the high-ratio direction for upper limits on the fraction of original D2 filled. Test 50% and 75% filling. Reject the natural plus fill envelope itself if even zero filling fails. Check the effect of relaxing the ratio, the error model, the reduction and excess line-specific residuals.
+
+Calibrate false alarms and recovery in synthetic paired depth estimates. Check how fitting the wrong width changes the interpretation. No extrapolation to laser power or population rates. Hold out new transits and all raw spectra. No prior holdouts are used. No external registration.

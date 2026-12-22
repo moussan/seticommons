@@ -1,0 +1,21 @@
+planet,method,grid_ceiling,bias_threshold_ppm,excludes75
+WASP-69b,weighted,0.7833667587,0,0
+WASP-69b,unweighted,0.8090700232,0,0
+HD 189733 b,weighted,0.824625265,0,0
+HD 189733 b,unweighted,0.7414600796,78.05800708,1
+WASP-21b,weighted,0.8333534674,0,0
+WASP-21b,unweighted,0.8050882193,0,0
+WASP-49b,weighted,1,0,0
+WASP-49b,unweighted,0.9284156537,0,0
+WASP-79b,weighted,0.8468477079,0,0
+WASP-79b,unweighted,0.8283515485,0,0
+WASP-76b,weighted,0.7451428932,39.46476074,1
+WASP-76b,unweighted,0.8608118602,0,0
+MASCARA-2b,weighted,0.7975563201,0,0
+MASCARA-2b,unweighted,0.7975563201,0,0
+WASP-121b,weighted,0.7270696522,196.1823355,1
+WASP-121b,unweighted,0.8076823047,0,0
+WASP-189b,weighted,0.5731730545,228.9449347,1
+WASP-189b,unweighted,0.6033726499,228.9449347,1
+KELT-9b,weighted,0.8922039102,0,0
+KELT-9b,unweighted,0.9244513977,0,0

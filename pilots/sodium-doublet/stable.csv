@@ -1,0 +1,81 @@
+scenario,planet,either_method_ceiling,trigger,reject_half,reject_three_quarters
+baseline,WASP-69b,0.8090700232,0,0,0
+baseline,HD 189733 b,0.824625265,0,0,0
+baseline,WASP-21b,0.8333534674,0,0,0
+baseline,WASP-49b,1,0,0,0
+baseline,WASP-79b,0.8468477079,0,0,0
+baseline,WASP-76b,0.8608118602,0,0,0
+baseline,MASCARA-2b,0.7975563201,0,0,0
+baseline,WASP-121b,0.8076823047,0,0,0
+baseline,WASP-189b,0.6033726499,0,0,1
+baseline,KELT-9b,0.9244513977,0,0,0
+independent,WASP-69b,0.6512046701,0,0,1
+independent,HD 189733 b,0.767387194,0,0,0
+independent,WASP-21b,0.7648790675,0,0,0
+independent,WASP-49b,1,0,0,0
+independent,WASP-79b,0.7695932155,0,0,0
+independent,WASP-76b,0.814233881,0,0,0
+independent,MASCARA-2b,0.7415730177,0,0,1
+independent,WASP-121b,0.6954049669,0,0,1
+independent,WASP-189b,0.497834929,0,1,1
+independent,KELT-9b,0.882492687,0,0,0
+no_rounding,WASP-69b,0.8052419101,0,0,0
+no_rounding,HD 189733 b,0.8016034795,0,0,0
+no_rounding,WASP-21b,0.8251739688,0,0,0
+no_rounding,WASP-49b,1,0,0,0
+no_rounding,WASP-79b,0.8383758426,0,0,0
+no_rounding,WASP-76b,0.8430883504,0,0,0
+no_rounding,MASCARA-2b,0.765892279,0,0,0
+no_rounding,WASP-121b,0.7829403468,0,0,0
+no_rounding,WASP-189b,0.429339875,0,1,1
+no_rounding,KELT-9b,0.87558821,0,0,0
+looser_ratio,WASP-69b,0.8181619269,0,0,0
+looser_ratio,HD 189733 b,0.8329764429,0,0,0
+looser_ratio,WASP-21b,0.8412890166,0,0,0
+looser_ratio,WASP-49b,1,0,0,0
+looser_ratio,WASP-79b,0.8541406742,0,0,0
+looser_ratio,WASP-76b,0.8674398669,0,0,0
+looser_ratio,MASCARA-2b,0.8071964954,0,0,0
+looser_ratio,WASP-121b,0.8168402902,0,0,0
+looser_ratio,WASP-189b,0.6222596666,0,0,1
+looser_ratio,KELT-9b,0.9280489502,0,0,0
+larger_errors,WASP-69b,0.9079198766,0,0,0
+larger_errors,HD 189733 b,0.8740686198,0,0,0
+larger_errors,WASP-21b,0.8933905267,0,0,0
+larger_errors,WASP-49b,1,0,0,0
+larger_errors,WASP-79b,0.9116942316,0,0,0
+larger_errors,WASP-76b,0.9098127259,0,0,0
+larger_errors,MASCARA-2b,0.844464259,0,0,0
+larger_errors,WASP-121b,0.8936750786,0,0,0
+larger_errors,WASP-189b,0.6773215485,0,0,1
+larger_errors,KELT-9b,0.9772368916,0,0,0
+bias100ppm,WASP-69b,0.8110642435,0,0,0
+bias100ppm,HD 189733 b,0.8361218428,0,0,0
+bias100ppm,WASP-21b,0.8375715694,0,0,0
+bias100ppm,WASP-49b,1,0,0,0
+bias100ppm,WASP-79b,0.8512119996,0,0,0
+bias100ppm,WASP-76b,0.8697449635,0,0,0
+bias100ppm,MASCARA-2b,0.8131206447,0,0,0
+bias100ppm,WASP-121b,0.820008402,0,0,0
+bias100ppm,WASP-189b,0.6739146252,0,0,1
+bias100ppm,KELT-9b,0.9471782399,0,0,0
+bias300ppm,WASP-69b,0.8150183471,0,0,0
+bias300ppm,HD 189733 b,0.8579794539,0,0,0
+bias300ppm,WASP-21b,0.8458496384,0,0,0
+bias300ppm,WASP-49b,1,0,0,0
+bias300ppm,WASP-79b,0.85976792,0,0,0
+bias300ppm,WASP-76b,0.8868824603,0,0,0
+bias300ppm,MASCARA-2b,0.8422679089,0,0,0
+bias300ppm,WASP-121b,0.8433891399,0,0,0
+bias300ppm,WASP-189b,0.7919268216,0,0,0
+bias300ppm,KELT-9b,0.9876415142,0,0,0
+combined,WASP-69b,0.9137040115,0,0,0
+combined,HD 189733 b,0.8894817472,0,0,0
+combined,WASP-21b,0.9018176438,0,0,0
+combined,WASP-49b,1,0,0,0
+combined,WASP-79b,0.9192857812,0,0,0
+combined,WASP-76b,0.9214246297,0,0,0
+combined,MASCARA-2b,0.8647993908,0,0,0
+combined,WASP-121b,0.9079283643,0,0,0
+combined,WASP-189b,0.7496146443,0,0,1
+combined,KELT-9b,0.9962422235,0,0,0

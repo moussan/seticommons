@@ -1,0 +1,91 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1110 640" width="1110" height="640" role="img" aria-labelledby="title desc">
+<title id="title">Selective sodium emission during transit</title>
+<desc id="desc">WASP-189b alone has both limits below 75%. A simulated narrow line at 75% of absorption depth can produce only a 15% change in a fitted line.</desc>
+<rect width="1110" height="640" fill="#f8f8f4"/>
+<text x="33.00" y="45" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="29" font-weight="700" fill="#172e41">How much of the stronger sodium line could be filled?</text>
+<path d="M33.000,69 L1077.000,69" stroke="#c2cbca" stroke-width="1" stroke-dasharray="none"/>
+<text x="33.00" y="109" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="700" fill="#172e41">Upper limits from ten planets</text>
+<circle cx="42.000" cy="145" r="5.8" fill="#006864"/>
+<text x="57.00" y="150" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#006864">Weighted</text>
+<rect x="165.000" y="140" width="10" height="10" stroke="#a84513" stroke-width="2.3" fill="#f8f8f4"/>
+<text x="186.00" y="150" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#a84513">Unweighted</text>
+<text x="571.00" y="150" text-anchor="end" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#172e41">75% test</text>
+<path d="M179.000,177 L179.000,548" stroke="#d4dcde" stroke-width="1" stroke-dasharray="none"/>
+<text x="179.00" y="574" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#425665">50%</text>
+<path d="M254.000,177 L254.000,548" stroke="#d4dcde" stroke-width="1" stroke-dasharray="none"/>
+<text x="254.00" y="574" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#425665">60%</text>
+<path d="M329.000,177 L329.000,548" stroke="#d4dcde" stroke-width="1" stroke-dasharray="none"/>
+<text x="329.00" y="574" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#425665">70%</text>
+<path d="M366.500,177 L366.500,548" stroke="#172e41" stroke-width="1.5" stroke-dasharray="6 4"/>
+<path d="M404.000,177 L404.000,548" stroke="#d4dcde" stroke-width="1" stroke-dasharray="none"/>
+<text x="404.00" y="574" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#425665">80%</text>
+<path d="M479.000,177 L479.000,548" stroke="#d4dcde" stroke-width="1" stroke-dasharray="none"/>
+<text x="479.00" y="574" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#425665">90%</text>
+<path d="M554.000,177 L554.000,548" stroke="#d4dcde" stroke-width="1" stroke-dasharray="none"/>
+<text x="554.00" y="574" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="400" fill="#425665">100%</text>
+<text x="33.00" y="200" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#172e41">WASP-189b</text>
+<path d="M233.880,190 L256.529,198" stroke="#81939a" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="233.880" cy="190" r="5.8" fill="#006864"/>
+<rect x="251.529" y="193" width="10" height="10" stroke="#a84513" stroke-width="2.3" fill="#f8f8f4"/>
+<text x="33.00" y="237" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#172e41">MASCARA-2b</text>
+<path d="M402.167,227 L402.167,235" stroke="#81939a" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="402.167" cy="227" r="5.8" fill="#006864"/>
+<rect x="397.167" y="230" width="10" height="10" stroke="#a84513" stroke-width="2.3" fill="#f8f8f4"/>
+<text x="33.00" y="274" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#172e41">WASP-121b</text>
+<path d="M349.302,264 L409.762,272" stroke="#81939a" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="349.302" cy="264" r="5.8" fill="#006864"/>
+<rect x="404.762" y="267" width="10" height="10" stroke="#a84513" stroke-width="2.3" fill="#f8f8f4"/>
+<text x="33.00" y="311" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#172e41">WASP-69b</text>
+<path d="M391.525,301 L410.803,309" stroke="#81939a" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="391.525" cy="301" r="5.8" fill="#006864"/>
+<rect x="405.803" y="304" width="10" height="10" stroke="#a84513" stroke-width="2.3" fill="#f8f8f4"/>
+<text x="33.00" y="348" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#172e41">HD 189733 b</text>
+<path d="M422.469,338 L360.095,346" stroke="#81939a" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="422.469" cy="338" r="5.8" fill="#006864"/>
+<rect x="355.095" y="341" width="10" height="10" stroke="#a84513" stroke-width="2.3" fill="#f8f8f4"/>
+<text x="33.00" y="385" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#172e41">WASP-21b</text>
+<path d="M429.015,375 L407.816,383" stroke="#81939a" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="429.015" cy="375" r="5.8" fill="#006864"/>
+<rect x="402.816" y="378" width="10" height="10" stroke="#a84513" stroke-width="2.3" fill="#f8f8f4"/>
+<text x="33.00" y="422" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#172e41">WASP-79b</text>
+<path d="M439.136,412 L425.264,420" stroke="#81939a" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="439.136" cy="412" r="5.8" fill="#006864"/>
+<rect x="420.264" y="415" width="10" height="10" stroke="#a84513" stroke-width="2.3" fill="#f8f8f4"/>
+<text x="33.00" y="459" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#172e41">WASP-76b</text>
+<path d="M362.857,449 L449.609,457" stroke="#81939a" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="362.857" cy="449" r="5.8" fill="#006864"/>
+<rect x="444.609" y="452" width="10" height="10" stroke="#a84513" stroke-width="2.3" fill="#f8f8f4"/>
+<text x="33.00" y="496" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#172e41">KELT-9b</text>
+<path d="M473.153,486 L497.339,494" stroke="#81939a" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="473.153" cy="486" r="5.8" fill="#006864"/>
+<rect x="492.339" y="489" width="10" height="10" stroke="#a84513" stroke-width="2.3" fill="#f8f8f4"/>
+<text x="33.00" y="533" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#172e41">WASP-49b</text>
+<path d="M554.000,523 L500.312,531" stroke="#81939a" stroke-width="2" stroke-dasharray="none"/>
+<circle cx="554.000" cy="523" r="5.8" fill="#006864"/>
+<rect x="495.312" y="526" width="10" height="10" stroke="#a84513" stroke-width="2.3" fill="#f8f8f4"/>
+<text x="367.00" y="612" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#425665">Filled fraction of the original D2 depth</text>
+<path d="M601.000,98 L601.000,610" stroke="#c2cbca" stroke-width="1" stroke-dasharray="none"/>
+<text x="633.00" y="109" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="21" font-weight="700" fill="#172e41">What if the emission is narrow?</text>
+<text x="633.00" y="150" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#425665">Each synthetic peak fills 75% at line center.</text>
+<text x="633.00" y="176" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#425665">The fitted depth can change much less.</text>
+<text x="633.00" y="224" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#425665">Width ratio</text>
+<text x="771.00" y="224" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="15" font-weight="700" fill="#425665">Apparent filling after refitting</text>
+<text x="633.00" y="272" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#172e41">0.10 ×</text>
+<path d="M763.000,266 L806.214,266" stroke="#006864" stroke-width="22" stroke-dasharray="none"/>
+<text x="819.21" y="272" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#172e41">14.6%</text>
+<text x="633.00" y="325" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#172e41">0.25 ×</text>
+<path d="M763.000,319 L858.527,319" stroke="#006864" stroke-width="22" stroke-dasharray="none"/>
+<text x="871.53" y="325" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#172e41">32.4%</text>
+<text x="633.00" y="378" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#172e41">0.50 ×</text>
+<path d="M763.000,372 L921.728,372" stroke="#006864" stroke-width="22" stroke-dasharray="none"/>
+<text x="934.73" y="378" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#172e41">53.8%</text>
+<text x="633.00" y="431" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#172e41">1.00 ×</text>
+<path d="M763.000,425 L984.250,425" stroke="#006864" stroke-width="22" stroke-dasharray="none"/>
+<text x="997.25" y="431" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#172e41">75.0%</text>
+<text x="633.00" y="484" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="17" font-weight="400" fill="#172e41">2.00 ×</text>
+<path d="M763.000,478 L976.788,478" stroke="#006864" stroke-width="22" stroke-dasharray="none"/>
+<text x="989.79" y="484" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="700" fill="#172e41">72.5%</text>
+<text x="633.00" y="544" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#425665">Width ratio compares the emission width</text>
+<text x="633.00" y="568" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#425665">with the absorption width after instrumental</text>
+<text x="633.00" y="592" text-anchor="start" font-family="DejaVu Sans, sans-serif" font-size="16" font-weight="400" fill="#425665">broadening. Both lines are centered.</text>
+</svg>

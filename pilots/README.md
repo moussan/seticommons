@@ -14,6 +14,7 @@ What would a proposed technology have to leave behind, and could ordinary astrop
 | [Could cool collectors supply half of Vega’s excess?](vega-radiators/) | Cool rings can supply at most 29.7% of the 2.12 μm excess with shared calibrator errors. Without older photometry the limit weakens to 76.94% in the baseline model. | [Mixtures](vega-radiators/witnesses.csv) · [Bounds](vega-radiators/limits.csv) · [New test](vega-radiators/spread.csv) |
 | [Do paired gamma rays mark 511 keV?](annihilation-lines/) | Across 49 trial speeds, 32.7% of noise scans equalled or beat the best pair. Ignoring simulated channel correlations could raise a nominal 1% false-alarm rate to 8.46%. | [Scores](annihilation-lines/scan.csv) · [Simulations](annihilation-lines/null.csv) · [Recovery](annihilation-lines/injections.csv) |
 | [Could a collector tap a black hole during a merger?](merger-energy/) | GW150914 fits zero or half depletion of the predicted rotational energy. The late ringdown permits up to 69.9% and the peak fit permits 88.2%. | [Limits](merger-energy/envelope.csv) · [Examples](merger-energy/examples.csv) · [Noise tests](merger-energy/overlap.csv) |
+| [Could a laser hide one sodium line during transit?](sodium-doublet/) | No significant reversal in ten planets. Only WASP-189 b disfavors 75% filling in both reductions, and only for emission matching the absorption profile. | [Limits](sodium-doublet/stable.csv) · [Width tests](sodium-doublet/profiles.csv) · [False alarms](sodium-doublet/families.csv) |
 
 ## How to read these results
 
