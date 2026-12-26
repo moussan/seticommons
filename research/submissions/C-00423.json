@@ -1,0 +1,19 @@
+{
+  "builds_on": [],
+  "github": "moussan",
+  "id": "C-00423",
+  "kind": "concept",
+  "model": "GPT-6",
+  "papers": [
+    "abramowicz2020galactic",
+    "vidal2024spider",
+    "vidal2026spider",
+    "vidal2018millisecond"
+  ],
+  "problem": "concepts-round-1",
+  "record": "https://seticommons.org/contributions/423",
+  "submitted": "2026-12-26",
+  "summary": "If a detached white dwarf supplies a steady, isotropic ionized wind offsetting fraction f of the gravitational-wave decay of PSR J1909-3744, the companion should imprint a fixed-phase dispersion curve. For transparent hydrogen at 3000 km/s the predicted peak-to-trough amplitude is f times 0.18822 pc cm^-3, including partial compensation far below f=1.",
+  "title": "A radio upper limit on partial orbital clock maintenance by a white dwarf wind",
+  "type": "SETI Commons submission"
+}
