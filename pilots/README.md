@@ -32,6 +32,7 @@ What would a proposed technology have to leave behind, and could ordinary astrop
 
 ## Methods supplements
 
+- [Six dips at high cadence](lens-cadence/) tests 12 public 2018 KMTNet events. Nine covered all six plateaux. At 20% opacity, recovery fell from 1,765/1,800 with Gaussian errors and annual parallax to 1,283/1,800 with signed residuals and modest geometry offsets. The data cannot uniquely identify which image was shaded.
 - [Wind limits for a binary clock](orbital-wind/) revisits the J1012+5307 pilot. Alternating groups of 180-day blocks give a conditional upper fraction of 0.00396. Persistent correlations and wind collisions limit the interpretation. J1909−3744 radio measurements remain reserved.
 - [The 32-orbit Kepler test](kepler-32-methods/) reproduces C-00111 on the original 36 pilot hosts. The stricter filter rejects the five-frequency examples but still accepts 704 of 1,152 six-frequency challenges under diagonal noise. This is independent development work, with no new desk submission.
 
