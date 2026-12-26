@@ -1,0 +1,7 @@
+check,value
+dust_equation_error,6.661338148e-16
+half_equation_error,0
+lp_32,0.6315540548
+lp_64,0.6319643047
+lp_128,0.632067406
+mixed_trials_passed,8192
