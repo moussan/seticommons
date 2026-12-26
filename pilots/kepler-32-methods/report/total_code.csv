@@ -1,0 +1,6 @@
+trial,parameter,n,screen,positive_single,remove_one,all_pairs,extra_triple,exact_screen,exact_positive_single,exact_remove_one,exact_all_pairs,exact_extra_triple
+code,0.005,1152,491,483,314,309,134,487,483,314,309,134
+code,0.01,1152,604,600,548,542,418,604,600,548,542,418
+code,0.02,1152,785,779,684,676,590,780,775,684,676,590
+code,0.05,1152,1066,1064,961,956,834,1065,1064,961,956,834
+code,0.1,1152,1152,1152,1139,1138,1030,1152,1152,1139,1138,1030

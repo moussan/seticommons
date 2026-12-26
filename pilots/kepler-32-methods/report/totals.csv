@@ -1,0 +1,16 @@
+kind,subset,hosts,trials,historic,historic_plus,simulated,simulated_plus
+observed,all,36,36,0,0,0,0
+observed,odd blocks,17,17,0,0,0,0
+observed,even blocks,19,19,0,0,0,0
+code,all,36,1152,956,834,1033,979
+code,odd blocks,17,544,468,444,489,472
+code,even blocks,19,608,488,390,544,507
+pair,all,36,36864,100,0,304,235
+pair,odd blocks,17,17408,0,0,93,64
+pair,even blocks,19,19456,100,0,211,171
+three,all,36,1152,756,0,782,31
+three,odd blocks,17,544,414,0,418,14
+three,even blocks,19,608,342,0,364,17
+five,all,36,1152,938,899,1000,987
+five,odd blocks,17,544,464,455,485,482
+five,even blocks,19,608,474,444,515,505

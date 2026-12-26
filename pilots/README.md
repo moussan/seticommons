@@ -30,6 +30,10 @@ What would a proposed technology have to leave behind, and could ordinary astrop
 | [Could an opaque screen cause half of Elsie’s red dimming?](elsie-colours/) | Dust alone and a half-grey model reproduce both optical ratios. The two example models predict infrared-to-red depth ratios of 0.161 and 0.518. No infrared measurement was used. | [Derivation](elsie-colours/BOUND.md) · [Models](elsie-colours/models.csv) · [Telescope check](elsie-colours/gtc.csv) · [Forecasts](elsie-colours/forecast.csv) |
 | [Could a small rotating mass hide a gravitational-wave beacon at Vela?](pulsar-mass/) | At 1% of spin-down power, the upper tone can carry at most 5.78% of the signal. A 0.10 Earth-mass budget inside 335 km needs at least 83.26% there. Doubling the radius removes the conflict. | [Proof](pulsar-mass/BOUND.md) · [Limits](pulsar-mass/limits.csv) · [Mass test](pulsar-mass/conflict.csv) |
 
+## Methods supplements
+
+- [The 32-orbit Kepler test](kepler-32-methods/) reproduces C-00111 on the original 36 pilot hosts. The stricter filter rejects the five-frequency examples but still accepts 704 of 1,152 six-frequency challenges under diagonal noise. This is independent development work, with no new desk submission.
+
 ## Research in progress
 
 - [Mars seasonal oxygen source and co-product screen](mars-oxygen-checkpoint/): published summaries imply about 370 ppm extra O₂ in MY33; equal CO retention predicts 740 ppm CO. Individual data unavailable during archive outage, so this is a conditional budget and sensitivity checkpoint, **not a completed validation or submission**.
