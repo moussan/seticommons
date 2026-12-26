@@ -29,6 +29,7 @@ What would a proposed technology have to leave behind, and could ordinary astrop
 | [Could a collector at Io draw a steady 500 GW?](io-power/) | Across 1,050 southern auroral samples, the fixed draw exceeds one model’s budget 36 times and another’s zero times. A 70% draw fits both under optimistic energy conversion. | [Models](io-power/models.csv) · [Storage](io-power/dispatch.csv) · [Simulations](io-power/trials.csv) |
 | [Could an opaque screen cause half of Elsie’s red dimming?](elsie-colours/) | Dust alone and a half-grey model reproduce both optical ratios. The two example models predict infrared-to-red depth ratios of 0.161 and 0.518. No infrared measurement was used. | [Derivation](elsie-colours/BOUND.md) · [Models](elsie-colours/models.csv) · [Telescope check](elsie-colours/gtc.csv) · [Forecasts](elsie-colours/forecast.csv) |
 | [Could a small rotating mass hide a gravitational-wave beacon at Vela?](pulsar-mass/) | At 1% of spin-down power, the upper tone can carry at most 5.78% of the signal. A 0.10 Earth-mass budget inside 335 km needs at least 83.26% there. Doubling the radius removes the conflict. | [Proof](pulsar-mass/BOUND.md) · [Limits](pulsar-mass/limits.csv) · [Mass test](pulsar-mass/conflict.csv) · [Angular momentum and internal flow](pulsar-mass/circulation/) |
+| [How much oxygen could a CO₂ splitter supply at Gale?](gale-co-products/) | In ten early Curiosity experiments, equal survival of both gases gives a conditional oxygen share limit of 39.0%. Larger typical errors shared across sessions erase the exclusion of a half share. | [Calibration](gale-co-products/sensitivity.svg) · [Proof](gale-co-products/METHODS.md) · [Data checks](gale-co-products/audit.csv) · [Two compatible models](gale-co-products/examples.csv) |
 
 ## Methods supplements
 
@@ -36,9 +37,9 @@ What would a proposed technology have to leave behind, and could ordinary astrop
 - [Wind limits for a binary clock](orbital-wind/) revisits the J1012+5307 pilot. Alternating groups of 180-day blocks give a conditional upper fraction of 0.00396. Persistent correlations and wind collisions limit the interpretation. J1909−3744 radio measurements remain reserved.
 - [The 32-orbit Kepler test](kepler-32-methods/) reproduces C-00111 on the original 36 pilot hosts. The stricter filter rejects the five-frequency examples but still accepts 704 of 1,152 six-frequency challenges under diagonal noise. This is independent development work, with no new desk submission.
 
-## Research in progress
+## Earlier work
 
-- [Mars seasonal oxygen source and co-product screen](mars-oxygen-checkpoint/): published summaries imply about 370 ppm extra O₂ in MY33; equal CO retention predicts 740 ppm CO. Individual data unavailable during archive outage, so this is a conditional budget and sensitivity checkpoint, **not a completed validation or submission**.
+- [Mars seasonal oxygen checkpoint](mars-oxygen-checkpoint/) used published MY33 summaries. [The paired-gas study](gale-co-products/) tests a separate question on early MY31–32 measurements. It leaves the individual later years reserved.
 
 ## How to read these results
 
