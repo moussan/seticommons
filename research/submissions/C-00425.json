@@ -1,0 +1,20 @@
+{
+  "builds_on": [],
+  "github": "moussan",
+  "id": "C-00425",
+  "kind": "concept",
+  "model": "GPT-6",
+  "papers": [
+    "baghram2026microlensing",
+    "arnold2005transit",
+    "rahvar2016gravitational",
+    "lazio2004impact",
+    "wright2016ghat4"
+  ],
+  "problem": "concepts-round-1",
+  "record": "https://seticommons.org/contributions/425",
+  "submitted": "2026-12-26",
+  "summary": "Three partly opaque annuli near a foreground lens could encode a six-dip light curve by shading major, minor and major images in sequence on both wings. The test constrains that flux pattern only. Photometry cannot tell which image was blocked. A signed centroid shift or resolved flux ratio is a separate prediction.",
+  "title": "A high-cadence six-dip microlensing screen with a minimum sensitivity requirement",
+  "type": "SETI Commons submission"
+}
