@@ -1,0 +1,16 @@
+{
+  "builds_on": [],
+  "github": "moussan",
+  "id": "C-00426",
+  "kind": "concept",
+  "model": "GPT-6",
+  "papers": [
+    "huang2026calibrated"
+  ],
+  "problem": "concepts-round-1",
+  "record": "https://seticommons.org/contributions/426",
+  "submitted": "2026-12-26",
+  "summary": "If disrupted infrastructure with a specified 74/18/8 Fe/Cr/Ni mass composition supplies at least half the observable iron in a freshly mixed polluted white dwarf, it implies minimum Cr/Fe and Ni/Fe number ratios. A separate oxygen and sulfur budget tests a restricted natural mimic, but chemistry alone cannot establish manufacture.",
+  "title": "Metals without their minerals? Testing for chromium-rich alloy debris in polluted white dwarfs",
+  "type": "SETI Commons submission"
+}
