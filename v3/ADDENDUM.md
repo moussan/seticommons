@@ -1,0 +1,6 @@
+# Secondary gap check • 2026-12-27 UTC before retrieving any of the listed extra stars
+
+The initial primary controls left short near-depth systems unrepresented. After reading the initial sample, review of a delayed NASA TAP response from the metadata stage revealed additional published systems. Freeze all remaining disjoint entries in that response at 7500 <= depth < 15000 ppm and 1 <= duration < 3 h using addendum.py. Keep all earlier exclusions. No replacements. Apply the same Q5 cuts, matching, templates, negative controls and per-star bootstrap. Read the corresponding parameters directly from cumulative (time0bk is already BKJD). The shortest period can place a true primary transit in the shifted control's baseline. Show the extent of this overlap. Keep this final check separate from all original strata and do not adjust any detector or v2 result. Also cross-identify the initial exploratory short near-depth systems against this catalog only as a retrospective annotation.
+
+Initial NASA request on the public https://exoplanetarchive.ipac.caltech.edu/TAP/sync endpoint with format=csv
+select top 40 kepid,kepoi_name,kepler_name,koi_period,koi_time0bk,koi_duration,koi_depth,koi_ror,koi_impact from cumulative where koi_disposition='CONFIRMED' and koi_depth>7000 and koi_period between 2 and 30 order by kepid

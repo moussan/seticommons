@@ -1,0 +1,37 @@
+# Kepler Q5 intermittent disks and external profile checks
+
+This study was completed before assignment. Local version records describe the sequence, without public registration or independently certified timing. The v1 pilot informed v2. The 27 December 2026 v2 selection and primary comparison were recorded before new photometry (4276206), then the incorrect long control was recorded and separately corrected (33c4318) before fetching the replacement. See v2/FREEZE.md, CONTROL_CORRECTION.md, METHODS.md and SOURCES.md. The v2 numerical version was 06ca312cbdb660f9b82a62d96edd04c2b4aa3392. Later correlation, repeat, duration and combined stress tests are exploratory.
+
+The external plan c0f239644fccada8965933032cd445a78ec7d387 preceded the 39 new light curves. The follow-up f309c721ec473682d000350fda40919f8ccf22e6 preceded three more, after the gap was known. See v3/FREEZE.md, ADDENDUM.md and REPORT.md. The v3 numerical version was eac06a6a33b96392abe1b2de6cf66c3c8563c3a7. These are provenance identifiers only. No detector, simulated parameter, fitted output or membership changed in this edition. The catalogue columns from the three-system follow-up are available only in the locally regenerated tables.
+
+## Reproduction
+
+Use an isolated Linux x86-64 directory, CPython 3.12.3 standard library, GNU C++ 13.3.0 with C++17, GNU coreutils and POSIX sh. Keep assertions enabled. After reconstruction run the commands below from the restored root. Online mode retrieves public selection metadata and about 100 MiB of targeted photometry. For a populated cache omit both --online arguments.
+
+```sh
+python3 -c 'import sys; assert sys.version_info[:3]==(3,12,3) and __debug__'
+test "$(g++ -dumpfullversion)" = 13.3.0
+JOBS=3 sh v2/run.sh --online
+sh v3/run.sh --online
+python3 check_numbers.py
+```
+
+The two launchers first verify all 20 metadata inputs. retrieval.json specifies GETs, rows, raw SHA-256 and normalized content SHA-256. S3 uses the first 500 directories per block only. Preserve every ordered prefix, excluding variable continuation tokens. VizieR preserves all nonempty non-comment lines including header, units, separators and order. NASA preserves all lines. Join with LF and end with LF. Raw differences are reported. Changed content stops the run. The old raw pins remain in PREFIXES, FROZEN and ADDENDUM for historical comparison. The normalized checks replace only those metadata byte checks. The NASA request reconstructs the recorded query and CSV format. No particular original percent encoding is claimed.
+
+The original 42-target exclusion list and three cited control parameters are selection inputs. The ordered 288-target list and the 333 exclusion IDs are regenerated and verified by v2/select.py. Run v2 before v3. Full object URLs and exact byte outcomes regenerate as v2/cohort.csv and v3/manifest.csv. The v2/cohort.py and v3/inputs.py URL templates use the nine-digit KIC padded with leading zeros, its first four digits as the parent directory and Q5 stamp 2010174085026. v2 requests bytes 0–20159 and then the remainder for qualifying targets. v3 reads full objects. A 404 marker is empty. A changed cohort or manifest stops replay. To restart after interruption rerun the same commands. Delete any failed partial cache in a disposable copy if needed. Per-star v2 computation is keyed by compiled executable and input. v3 copies regenerated v2 sufficient statistics and checks their hashes and detector identity. Source and output hashes are sensitive to line endings, compiler and numeric environment. Investigate mismatches before interpreting any values.
+
+v2/results.csv covers the full grid of area, period, flux scale, activation and geometry. An upper of 1 means no exclusion. v2/by_impact.csv resolves inclination. bootstrap.csv is paired across stars. contrast.csv reports simulation precision. All control, held-sample, phase, sign, duration, trigger and seed tables regenerate and are checked by OUTPUTS.sha256 in each stage. v3/summary.csv distinguishes eligible from scheduled comparisons, the original planet stratum from exploratory targets and the separate follow-up. stress_check.csv and forecast_check.csv give the sensitivity and exposure boundaries.
+
+## Credit and external selection
+
+NASA Kepler mission data were obtained from the Mikulski Archive for Space Telescopes via its public AWS mirror. Funding for the Kepler mission is provided by the NASA Science Mission Directorate. This work used CDS VizieR and the NASA Exoplanet Archive. The 27 December metadata queries used the Harvard mirror and the NASA cumulative table. The first TAP attempt timed out. A delayed response informed only the subsequent gap check and annotations.
+* [Holczer et al. 2016, Table 2](https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/ApJS/225/9/table2), timing, T14 and ppm depth. [Rowe et al. 2015, Table 4](https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/ApJS/217/16/table4), planet-candidate flag and shape. [Santerne et al. 2016, Table 1](https://vizier.cds.unistra.fr/viz-bin/VizieR?-source=J/A%2BA/587/A64/table1), object type. Exact responses came from the Harvard VizieR mirror on 2026-12-27 UTC. The program matches both KOI and KIC. It rejects a period difference above 0.001 day, median transit SNR below 20, duration outside 1–8 hours or unusable geometry. The query windows and other cuts appear in choose.py and each TSV request line. Santerne nonplanets are excluded. Remaining untyped or uncertain entries are exploratory except for four published systems.
+* [KOI-188 and KOI-195, Table 4](https://www.aanda.org/articles/aa/pdf/2014/12/aa24268-14.pdf#page=8), [KOI-889 confirmation](https://www.iap.fr/actualites/avoir/2013/Avril/Hebrard/KOI200-KOI889.pdf#page=5), [NASA KOI-217](https://exoplanetarchive.ipac.caltech.edu/overview/KOI-217) supply the four extra primary classifications. NASA cumulative query details and limits appear in ADDENDUM.md.
+
+## Data acknowledgments
+
+The [Kepler quarter 5 long-cadence observations](https://doi.org/10.17909/T9730T) were collected by Kepler and obtained through the Mikulski Archive for Space Telescopes at STScI via its AWS mirror. NASA’s Science Mission Directorate funded US institutions for Kepler. AURA operates STScI under NASA contract NAS5–26555. See [mission acknowledgments](https://archive.stsci.edu/publishing/mission-acknowledgements).
+
+This research used the [VizieR catalogue access tool](https://doi.org/10.26093/cds/vizier), CDS, Strasbourg, France, described by Ochsenbein, Bauer and Marcout (2000, A&AS 143, 23). Retrieval used the [Harvard mirror](https://vizier.cfa.harvard.edu/viz-bin/VizieR). Catalogue providers retain their rights. Only the analysis, selection rules, retrieval instructions and derived comparisons are supplied.
+
+Credit [Holczer et al. 2016](https://doi.org/10.26093/cds/vizier.22250009), [Rowe et al. 2015](https://doi.org/10.26093/cds/vizier.22170016), and [Santerne et al. 2016](https://doi.org/10.26093/cds/vizier.35870064). The follow-up used the [cumulative KOI table](https://doi.org/10.26133/NEA4) of the NASA Exoplanet Archive. The California Institute of Technology operates the archive under contract with NASA through the Exoplanet Exploration Program. [Archive citation instructions](https://exoplanetarchive.ipac.caltech.edu/docs/acknowledge.html) also request credit for the underlying studies. See the selection references above and v2/SOURCES.md.

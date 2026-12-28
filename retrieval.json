@@ -1,0 +1,122 @@
+{
+  "v2/prefixes/0045.xml": {
+    "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler/public/lightcurves/0045/&delimiter=/&max-keys=500",
+    "raw": "1ebbb134f504caa6f5cbf8fa6096393702d5f8e89052431499de2bc7e66b432e",
+    "content": "eaf2f6e506af9629655ccbda439a16385f6958f03d9fa9a6fbd16295b86ff2da",
+    "rows": 500
+  },
+  "v2/prefixes/0050.xml": {
+    "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler/public/lightcurves/0050/&delimiter=/&max-keys=500",
+    "raw": "a773f37f09e8eb88b4d62c923b3c1fbfeac9b6562831d426e93f49247b129342",
+    "content": "5bb5e03fb620bf65ca49685aac0de64296327b4b860a589c808c3a89ba3f00f3",
+    "rows": 500
+  },
+  "v2/prefixes/0055.xml": {
+    "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler/public/lightcurves/0055/&delimiter=/&max-keys=500",
+    "raw": "26943803c912f9d23541dcaf9b23e1051918b42351d46468b4ab8dbd5f04624b",
+    "content": "5028b78b1a8f2de2f923a2ee9d458ac2bb1bd970ae26e884e37d66067a85d0eb",
+    "rows": 500
+  },
+  "v2/prefixes/0060.xml": {
+    "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler/public/lightcurves/0060/&delimiter=/&max-keys=500",
+    "raw": "b71fd0815052f3713bdbc2b9ef7c43cf8e42049eb089aa105aaa9beb2f8978c2",
+    "content": "d7bbe89ca470287f7a0d9e1132c3b9d810df661934ab32e6eb5ffbef2c23ef81",
+    "rows": 500
+  },
+  "v2/prefixes/0065.xml": {
+    "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler/public/lightcurves/0065/&delimiter=/&max-keys=500",
+    "raw": "93f848108747af340281c8760e67a2ad80051600269a0bc254aa19fca23d941a",
+    "content": "65f03ea35060c18a4d949bb91aa35b7cd1a25102d2df6e155d204f695a8c20b4",
+    "rows": 500
+  },
+  "v2/prefixes/0070.xml": {
+    "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler/public/lightcurves/0070/&delimiter=/&max-keys=500",
+    "raw": "2ba4544d790104ecad1e550a8d574fe089abd035440c00b5e441e06fcfb35ec5",
+    "content": "8db4e3ac6f0dc8f9c25649214b57f8392686f8ac666092bb940e89b817f74e01",
+    "rows": 500
+  },
+  "v2/prefixes/0075.xml": {
+    "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler/public/lightcurves/0075/&delimiter=/&max-keys=500",
+    "raw": "e568de13abd5899ed6b2962d320827ff3586ee7443bda1a362a2e048286636d5",
+    "content": "149d0694d077301c25fa37f52b11e3ea1b9b0698f418687af8e275c87a1c3e6f",
+    "rows": 500
+  },
+  "v2/prefixes/0080.xml": {
+    "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler/public/lightcurves/0080/&delimiter=/&max-keys=500",
+    "raw": "4322c1d4b6bf743c1f891a0d49bc8ba274b00c1206b1b79111b8d335a5a04f05",
+    "content": "ffb29b23b5f6afdb9c5f333ba172d84d435aa1c60e6126dc038f19e06c400931",
+    "rows": 500
+  },
+  "v2/prefixes/0085.xml": {
+    "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler/public/lightcurves/0085/&delimiter=/&max-keys=500",
+    "raw": "3baece98d6e31c3047f960549a0a9b8398fa4d6865d83037fea612ac74f54d98",
+    "content": "bdec68968302f1b6ddcb8fe20c2bff5c8c8bbe61dd3582181e8d00a4f6df2de5",
+    "rows": 500
+  },
+  "v2/prefixes/0090.xml": {
+    "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler/public/lightcurves/0090/&delimiter=/&max-keys=500",
+    "raw": "91fae2a704abf20931bbf6829135ca74032d1ec31014f66e8f785e6ede7c6deb",
+    "content": "26c1487ddf1d5d0c028a3592e846f620aee08855f4829c016c91d092e97d75a6",
+    "rows": 500
+  },
+  "v2/prefixes/0095.xml": {
+    "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler/public/lightcurves/0095/&delimiter=/&max-keys=500",
+    "raw": "5f22835c568b615f13a61b5e6eda6aaa11e49c297cd63c6f4e9085267fbd76af",
+    "content": "d8354b4e88d1f5475888786b5929aa7c30d7606c4758e00ca3619317e60d9ae0",
+    "rows": 500
+  },
+  "v2/prefixes/0100.xml": {
+    "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler/public/lightcurves/0100/&delimiter=/&max-keys=500",
+    "raw": "cd634b68d9693be3c52219e2e9784a4e597401d3a9d709a14a127e7e18c84042",
+    "content": "a4c96c3e64a82ec729267fe25b4aed2ff9d03b5998a4542ffd316fcf09235c19",
+    "rows": 500
+  },
+  "v2/prefixes/0105.xml": {
+    "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler/public/lightcurves/0105/&delimiter=/&max-keys=500",
+    "raw": "cabfd87a6e1d9f01708a21a38c76ccb9532b97e7ee75868e167bc420dba4211d",
+    "content": "31d54458388e966e021ad07eda0fbec3fd0ed8e2fa9c3a2f00b2339103a207af",
+    "rows": 500
+  },
+  "v2/prefixes/0110.xml": {
+    "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler/public/lightcurves/0110/&delimiter=/&max-keys=500",
+    "raw": "fe841054fdc5f668772d5e4c386f27adef2549d9cbbd9f41f284b001f48f626e",
+    "content": "ebf7d2b1b5f23b790128b293f2a54583e18a05a44d45585fe91cc8ac614e7631",
+    "rows": 500
+  },
+  "v2/prefixes/0115.xml": {
+    "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler/public/lightcurves/0115/&delimiter=/&max-keys=500",
+    "raw": "4b5ea56b8df482ae8a4f4f772f6f864601901163074235d68b2b8e48845d1dc4",
+    "content": "7b622c84534589bedf252f1dd0b01fe2e968694b059f9263901703a475ecc9f3",
+    "rows": 500
+  },
+  "v2/prefixes/0120.xml": {
+    "url": "https://stpubdata.s3.amazonaws.com/?list-type=2&prefix=kepler/public/lightcurves/0120/&delimiter=/&max-keys=500",
+    "raw": "aa0cd9c783a54c916bf4180703ca5d19339cac56f271695d328e055897dc34ba",
+    "content": "cee3635078c0c036b348c414d88320e49b619f9430865e2de9f4cc01e94809f6",
+    "rows": 500
+  },
+  "v3/holczer.tsv": {
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2fApJS%2f225%2f9%2ftable2&-out=KIC%2cKOI%2cT0%2cPer%2cDur%2cDepth%2cSNR&Per=2.5..24&Depth=7500..40000&-out.max=200",
+    "raw": "c0e9dfa3b78ab52387edde4675316c98d82d465921818b5c38d75c648ef913b1",
+    "content": "8ef79986ba00633d7febd6201b4e4260062c7192e2bcfbcfefd152827af453ba",
+    "rows": 54
+  },
+  "v3/rowe.tsv": {
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2fApJS%2f217%2f16%2ftable4&-out=KIC%2cKOI%2cP%2cb%2cRp%2fR%2a%2cDepth%2cTdur%2cf_KOI&P=2.49..24.01&Depth=5000..50000&f_KOI=0&-out.max=200",
+    "raw": "8babdee967057f61136054c70d74f29dcf5dc37ae25be03d5179b15b208ec500",
+    "content": "a56c55f6c62aa4a78fe33bd7024a12ba153089a291ede5858b4f6504155a6731",
+    "rows": 96
+  },
+  "v3/santerne.tsv": {
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J%2fA%2bA%2f587%2fA64%2ftable1&-out=KIC%2cKOI%2cKepler%2cType%2cPer&Per=2.49..24.01&-out.max=200",
+    "raw": "c6be0a9df02692ea0d234c33660b8ce30d4460c011450943a2ac6bebbddab807",
+    "content": "ce4ad9e3f1bcb76b4bb7dfc8f15bc71742cba1fb4cf23439ab8aaaac0c3530a6",
+    "rows": 55
+  },
+  "v3/nasa.csv": {
+    "url": "https://exoplanetarchive.ipac.caltech.edu/TAP/sync?query=select+top+40+kepid%2Ckepoi_name%2Ckepler_name%2Ckoi_period%2Ckoi_time0bk%2Ckoi_duration%2Ckoi_depth%2Ckoi_ror%2Ckoi_impact+from+cumulative+where+koi_disposition%3D%27CONFIRMED%27+and+koi_depth%3E7000+and+koi_period+between+2+and+30+order+by+kepid&format=csv",
+    "raw": "bf442f3b949ce4d48b5c366f448b94fd5be10730b2f8fb2d489b66705338b338",
+    "content": "bf442f3b949ce4d48b5c366f448b94fd5be10730b2f8fb2d489b66705338b338",
+    "rows": 40
+  }
+}
