@@ -1,0 +1,1 @@
+SELECT source_id,ra,dec,parallax,parallax_error,pmra,pmdec,pmra_error,pmdec_error,radial_velocity,radial_velocity_error,ruwe FROM gaia_dr3_source WHERE parallax >= 10 AND parallax_over_error >= 5 AND (parallax >= 50 OR MOD(source_id,101) = 0)

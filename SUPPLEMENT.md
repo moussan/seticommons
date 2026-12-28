@@ -1,0 +1,4 @@
+# 28 Dec 2026 UTC • diagnostic additions after inspection
+
+Keep primary analysis unchanged. The steep development crossover disappears and the bright-floor null can favor a zone schedule. Diagnose the former by removing Wolf 359 from the rates without replacement. Diagnose the latter by truncating A and B to the C count separately in each block (hold unused time, no new route). Also impose an illustrative, uncalibrated low-elevation penalty of 10% per excess airmass on SEFD using the mean endpoint elevation of each visit, to test dependence on uniform sensitivity. Summarize the diurnal geometry and compare nominal fixed-pole crossings against C-00064, once with its RV values for the test only. Report exact control matching, cumulative rank coverage, and paired sign changes. All extensions are descriptive.
+Mon Dec 28 00:24:52 UTC 2026

@@ -1,0 +1,9 @@
+table,split,reason,count
+excluded,,IRSA_duplicate,75
+excluded,,low_SNR,1
+excluded,dev,group_secondary,443
+excluded,test,group_secondary,787
+wide_excluded,,IRSA_duplicate,75
+wide_excluded,,low_SNR,1
+wide_excluded,dev,group_secondary,899
+wide_excluded,test,group_secondary,1792

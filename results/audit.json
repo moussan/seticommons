@@ -1,0 +1,41 @@
+{
+  "primary": {
+    "schedules": 146,
+    "visits": 29028,
+    "min_el": 15.399269145842165,
+    "max_el": 79.56619519427012,
+    "min_az": -82.78487898078293,
+    "max_az": 442.38839212277514,
+    "max_azrate_deg_s": 0.0202467718274022,
+    "max_axis_difference_deg": 0.006064204474938606,
+    "max_coord_difference_arcsec": 0.08133106299845325,
+    "max_sun_alt_deg": -20.1229,
+    "short_flat": 13491
+  },
+  "wide_": {
+    "schedules": 3,
+    "visits": 607,
+    "min_el": 15.430477871009401,
+    "max_el": 78.0442408674225,
+    "min_az": -76.31147288139641,
+    "max_az": 439.78892292909967,
+    "max_azrate_deg_s": 0.013130482021173643,
+    "max_axis_difference_deg": 0.004165008622379673,
+    "max_coord_difference_arcsec": 0.08090423788979545,
+    "max_sun_alt_deg": -20.1229,
+    "short_flat": 0
+  },
+  "retro_": {
+    "schedules": 156,
+    "visits": 31912,
+    "min_el": 15.400299741604256,
+    "max_el": 79.54871374182481,
+    "min_az": -82.76210632714526,
+    "max_az": 442.27591143859314,
+    "max_azrate_deg_s": 0.01907832260816961,
+    "max_axis_difference_deg": 0.005843634938798914,
+    "max_coord_difference_arcsec": 0.08142821840707579,
+    "max_sun_alt_deg": -20.1229,
+    "short_flat": 12187
+  }
+}

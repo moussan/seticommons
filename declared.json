@@ -1,0 +1,97 @@
+[
+  {
+    "name": "test_route_A_count",
+    "value": 208,
+    "tolerance": 0
+  },
+  {
+    "name": "test_route_B_count",
+    "value": 207,
+    "tolerance": 0
+  },
+  {
+    "name": "test_route_C_count",
+    "value": 188,
+    "tolerance": 0
+  },
+  {
+    "name": "log_flat_BC_r50",
+    "value": 0.3367058650343756,
+    "tolerance": 1e-06
+  },
+  {
+    "name": "log_route_BC_r50",
+    "value": 0.21100250849595326,
+    "tolerance": 1e-06
+  },
+  {
+    "name": "log_paired_shift",
+    "value": -0.3727928986080651,
+    "tolerance": 1e-07
+  },
+  {
+    "name": "steep_flat_BC_r50",
+    "value": 40.32681507608236,
+    "tolerance": 1e-06
+  },
+  {
+    "name": "steep_route_BC_r50",
+    "value": 35.82146972424496,
+    "tolerance": 1e-06
+  },
+  {
+    "name": "steep_paired_shift",
+    "value": -0.10094048076557222,
+    "tolerance": 1e-07
+  },
+  {
+    "name": "test_log_BC_042_per_million_h",
+    "value": 0.6744403005941745,
+    "tolerance": 1e-06
+  },
+  {
+    "name": "steep_noisy_route_attainable",
+    "value": 486,
+    "tolerance": 0
+  },
+  {
+    "name": "steep_test_repartition_no_switch",
+    "value": 2348,
+    "tolerance": 0
+  },
+  {
+    "name": "log_test_repartition_shift",
+    "value": -0.3439843152905171,
+    "tolerance": 1e-07
+  },
+  {
+    "name": "log_test_as_scheduled_mc025",
+    "value": -0.36000033540238185,
+    "tolerance": 1e-07
+  },
+  {
+    "name": "log_test_as_scheduled_mc975",
+    "value": -0.33216521993310355,
+    "tolerance": 1e-07
+  },
+  {
+    "name": "log_test_remove_yield_shift_p50",
+    "value": -0.3511081746122258,
+    "tolerance": 1e-07
+  },
+  {
+    "name": "steep_test_as_scheduled_mc025",
+    "value": -0.15448122858960828,
+    "tolerance": 1e-07
+  },
+  {
+    "name": "steep_test_as_scheduled_mc975",
+    "value": -0.14845210208340434,
+    "tolerance": 1e-07
+  },
+  {
+    "name": "steep_test_remove_yield_shift_p50",
+    "value": -0.08707980163145257,
+    "tolerance": 1e-07
+  }
+]
