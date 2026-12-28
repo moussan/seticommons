@@ -1,0 +1,38 @@
+{
+  "gcs": {
+    "cache": "gcs",
+    "method": "GET",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=V/117A/newcat&-out.all&-out.max=unlimited",
+    "form": "",
+    "release": "V/117A/newcat",
+    "retrieved": "2026-12-28",
+    "sha256": "2e5646d4db1e74152f31b4b313848a9428d0b2d45f324384363d50d4a5e85586",
+    "rows": 16682
+  },
+  "sou": {
+    "cache": "sou",
+    "method": "GET",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J/A+A/616/A7&-out.all&-out.max=unlimited",
+    "form": "",
+    "release": "J/A+A/616/A7",
+    "retrieved": "2026-12-28",
+    "sha256": "bdebf9034492eac08f63396567bac8586c5c7472403bc661c466ca88b696e76a",
+    "rows": 76038
+  },
+  "hg": {
+    "sha256": "d855bb7206921c82a306b3b95b78b4c56d81cbb09b66c3f263260c6197c7d8cb",
+    "url": "https://vizier.cfa.harvard.edu/viz-bin/asu-tsv?-source=J/ApJS/254/42/catalog&-out.max=unlimited&-out=recno,HIP,Gaia,RA_ICRS,DE_ICRS,RV,plx,e_plx,pmRA,pmDE,e_pmRA,e_pmDE,pmRApmDEcor,e_pmRAhg,e_pmDEhg,pmRApmDEhg,EpochRAgaia,EpochDEgaia,EpochRAhip,EpochDEhip",
+    "rows": 115346,
+    "retrieved": "2026-12-28"
+  },
+  "radial_rows": {
+    "sha256": "717fcf11118c64e279c6476044024a6708bfe045df2d74a9ad33bd225fe36cf9",
+    "url": "https://seticommons.org/files/717fcf11118c64e279c6476044024a6708bfe045df2d74a9ad33bd225fe36cf9/radial_rows.csv",
+    "retrieved": "2026-12-28"
+  },
+  "matched_axes": {
+    "sha256": "0120323e0192520fe4642eac77e6d3d0f8ebe382c2f4872205f7c10cd923ce17",
+    "url": "https://seticommons.org/files/0120323e0192520fe4642eac77e6d3d0f8ebe382c2f4872205f7c10cd923ce17/matched_axes.csv",
+    "retrieved": "2026-12-28"
+  }
+}
